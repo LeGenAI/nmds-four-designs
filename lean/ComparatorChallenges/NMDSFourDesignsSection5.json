@@ -1,0 +1,13 @@
+{
+  "challenge_module": "ComparatorChallenges.NMDSFourDesignsChallenge",
+  "solution_module": "ComparatorChallenges.NMDSFourDesignsSolution",
+  "theorem_names": [
+    "NMDSFourDesigns.prop_5_4",
+    "NMDSFourDesigns.lem_5_8_2",
+    "NMDSFourDesigns.thm_5_9",
+    "NMDSFourDesigns.thm_1_3_1",
+    "NMDSFourDesigns.thm_1_3_2"
+  ],
+  "permitted_axioms": ["propext", "Quot.sound", "Classical.choice", "NMDSFourDesigns.Cited.dtt21Theorem11", "NMDSFourDesigns.Cited.gowQuinlan", "NMDSFourDesigns.Cited.bartoliZhou", "NMDSFourDesigns.Computed.trinomialCertificate"],
+  "enable_nanoda": false
+}

@@ -1,0 +1,22 @@
+q=128 d=0 (Frobenius orbit size 1): 0 six-dim submodules, 0 near-MDS
+q=128 d=1 (Frobenius orbit size 7): 0 six-dim submodules, 0 near-MDS
+  d=3: NMDS=True 4-design=True lambdas=[60]
+q=128 d=3 (Frobenius orbit size 7): 1 six-dim submodules, 1 near-MDS
+q=128 d=5 (Frobenius orbit size 7): 2 six-dim submodules, 0 near-MDS
+q=128 d=7 (Frobenius orbit size 7): 0 six-dim submodules, 0 near-MDS
+  d=9: NMDS=True 4-design=True lambdas=[60]
+q=128 d=9 (Frobenius orbit size 7): 2 six-dim submodules, 1 near-MDS
+q=128 d=11 (Frobenius orbit size 7): 0 six-dim submodules, 0 near-MDS
+q=128 d=13 (Frobenius orbit size 7): 0 six-dim submodules, 0 near-MDS
+q=128 d=15 (Frobenius orbit size 7): 0 six-dim submodules, 0 near-MDS
+q=128 d=19 (Frobenius orbit size 7): 0 six-dim submodules, 0 near-MDS
+q=128 d=21 (Frobenius orbit size 7): 0 six-dim submodules, 0 near-MDS
+q=128 d=23 (Frobenius orbit size 7): 0 six-dim submodules, 0 near-MDS
+q=128 d=27 (Frobenius orbit size 7): 0 six-dim submodules, 0 near-MDS
+q=128 d=29 (Frobenius orbit size 7): 0 six-dim submodules, 0 near-MDS
+q=128 d=31 (Frobenius orbit size 7): 0 six-dim submodules, 0 near-MDS
+q=128 d=43 (Frobenius orbit size 7): 0 six-dim submodules, 0 near-MDS
+q=128 d=47 (Frobenius orbit size 7): 0 six-dim submodules, 0 near-MDS
+q=128 d=55 (Frobenius orbit size 7): 0 six-dim submodules, 0 near-MDS
+q=128 d=63 (Frobenius orbit size 7): 0 six-dim submodules, 0 near-MDS
+## q=128: 5 six-dim invariant codes up to Frobenius; near-MDS: [(3, True, [60]), (9, True, [60])]

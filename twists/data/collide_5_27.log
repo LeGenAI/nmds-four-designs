@@ -1,0 +1,322 @@
+h=5 j= 2 AP=True  collision=False witness=(-1,-1) OK
+h=5 j= 3 AP=True  collision=False witness=(-1,-1) OK
+## h=5 poly=0x25 non-AP all collide, AP none: True  (0.5s)
+h=6 j= 2 AP=True  collision=False witness=(-1,-1) OK
+h=6 j= 3 AP=False collision=True  witness=(22,14) OK
+h=6 j= 4 AP=False collision=True  witness=(22,14) OK
+## h=6 poly=0x43 non-AP all collide, AP none: True  (0.0s)
+h=7 j= 2 AP=True  collision=False witness=(-1,-1) OK
+h=7 j= 3 AP=False collision=True  witness=(8,2) OK
+h=7 j= 4 AP=True  collision=False witness=(-1,-1) OK
+h=7 j= 5 AP=False collision=True  witness=(44,28) OK
+## h=7 poly=0x83 non-AP all collide, AP none: True  (0.0s)
+h=8 j= 2 AP=True  collision=False witness=(-1,-1) OK
+h=8 j= 3 AP=False collision=True  witness=(78,18) OK
+h=8 j= 4 AP=False collision=True  witness=(68,10) OK
+h=8 j= 5 AP=False collision=True  witness=(68,10) OK
+h=8 j= 6 AP=False collision=True  witness=(36,12) OK
+## h=8 poly=0x11d non-AP all collide, AP none: True  (0.0s)
+h=9 j= 2 AP=True  collision=False witness=(-1,-1) OK
+h=9 j= 3 AP=False collision=True  witness=(76,22) OK
+h=9 j= 4 AP=False collision=True  witness=(64,30) OK
+h=9 j= 5 AP=True  collision=False witness=(-1,-1) OK
+h=9 j= 6 AP=False collision=True  witness=(92,42) OK
+h=9 j= 7 AP=False collision=True  witness=(70,56) OK
+## h=9 poly=0x211 non-AP all collide, AP none: True  (0.0s)
+h=10 j= 2 AP=True  collision=False witness=(-1,-1) OK
+h=10 j= 3 AP=False collision=True  witness=(130,14) OK
+h=10 j= 4 AP=False collision=True  witness=(280,150) OK
+h=10 j= 5 AP=False collision=True  witness=(84,14) OK
+h=10 j= 6 AP=False collision=True  witness=(84,14) OK
+h=10 j= 7 AP=False collision=True  witness=(174,90) OK
+h=10 j= 8 AP=False collision=True  witness=(68,40) OK
+## h=10 poly=0x409 non-AP all collide, AP none: True  (0.0s)
+h=11 j= 2 AP=True  collision=False witness=(-1,-1) OK
+h=11 j= 3 AP=False collision=True  witness=(286,236) OK
+h=11 j= 4 AP=False collision=True  witness=(158,98) OK
+h=11 j= 5 AP=False collision=True  witness=(290,158) OK
+h=11 j= 6 AP=True  collision=False witness=(-1,-1) OK
+h=11 j= 7 AP=False collision=True  witness=(214,48) OK
+h=11 j= 8 AP=False collision=True  witness=(296,134) OK
+h=11 j= 9 AP=False collision=True  witness=(182,86) OK
+## h=11 poly=0x805 non-AP all collide, AP none: True  (0.0s)
+h=12 j= 2 AP=True  collision=False witness=(-1,-1) OK
+h=12 j= 3 AP=False collision=True  witness=(170,20) OK
+h=12 j= 4 AP=False collision=True  witness=(196,54) OK
+h=12 j= 5 AP=False collision=True  witness=(308,176) OK
+h=12 j= 6 AP=False collision=True  witness=(130,70) OK
+h=12 j= 7 AP=False collision=True  witness=(130,70) OK
+h=12 j= 8 AP=False collision=True  witness=(92,52) OK
+h=12 j= 9 AP=False collision=True  witness=(328,242) OK
+h=12 j=10 AP=False collision=True  witness=(128,86) OK
+## h=12 poly=0x1053 non-AP all collide, AP none: True  (0.0s)
+h=13 j= 2 AP=True  collision=False witness=(-1,-1) OK
+h=13 j= 3 AP=False collision=True  witness=(282,142) OK
+h=13 j= 4 AP=False collision=True  witness=(404,2) OK
+h=13 j= 5 AP=False collision=True  witness=(304,150) OK
+h=13 j= 6 AP=False collision=True  witness=(640,468) OK
+h=13 j= 7 AP=True  collision=False witness=(-1,-1) OK
+h=13 j= 8 AP=False collision=True  witness=(298,190) OK
+h=13 j= 9 AP=False collision=True  witness=(202,60) OK
+h=13 j=10 AP=False collision=True  witness=(334,54) OK
+h=13 j=11 AP=False collision=True  witness=(130,62) OK
+## h=13 poly=0x201b non-AP all collide, AP none: True  (0.0s)
+h=14 j= 2 AP=True  collision=False witness=(-1,-1) OK
+h=14 j= 3 AP=False collision=True  witness=(272,104) OK
+h=14 j= 4 AP=False collision=True  witness=(606,378) OK
+h=14 j= 5 AP=False collision=True  witness=(298,114) OK
+h=14 j= 6 AP=False collision=True  witness=(258,196) OK
+h=14 j= 7 AP=False collision=True  witness=(462,52) OK
+h=14 j= 8 AP=False collision=True  witness=(462,52) OK
+h=14 j= 9 AP=False collision=True  witness=(190,88) OK
+h=14 j=10 AP=False collision=True  witness=(560,204) OK
+h=14 j=11 AP=False collision=True  witness=(522,468) OK
+h=14 j=12 AP=False collision=True  witness=(370,252) OK
+## h=14 poly=0x402b non-AP all collide, AP none: True  (0.0s)
+h=15 j= 2 AP=True  collision=False witness=(-1,-1) OK
+h=15 j= 3 AP=False collision=True  witness=(174,16) OK
+h=15 j= 4 AP=False collision=True  witness=(8,2) OK
+h=15 j= 5 AP=False collision=True  witness=(586,304) OK
+h=15 j= 6 AP=False collision=True  witness=(612,266) OK
+h=15 j= 7 AP=False collision=True  witness=(944,4) OK
+h=15 j= 8 AP=True  collision=False witness=(-1,-1) OK
+h=15 j= 9 AP=False collision=True  witness=(156,68) OK
+h=15 j=10 AP=False collision=True  witness=(546,88) OK
+h=15 j=11 AP=False collision=True  witness=(586,178) OK
+h=15 j=12 AP=False collision=True  witness=(44,28) OK
+h=15 j=13 AP=False collision=True  witness=(1128,396) OK
+## h=15 poly=0x8003 non-AP all collide, AP none: True  (0.0s)
+h=16 j= 2 AP=True  collision=False witness=(-1,-1) OK
+h=16 j= 3 AP=False collision=True  witness=(392,2) OK
+h=16 j= 4 AP=False collision=True  witness=(576,188) OK
+h=16 j= 5 AP=False collision=True  witness=(642,314) OK
+h=16 j= 6 AP=False collision=True  witness=(314,180) OK
+h=16 j= 7 AP=False collision=True  witness=(1156,970) OK
+h=16 j= 8 AP=False collision=True  witness=(392,126) OK
+h=16 j= 9 AP=False collision=True  witness=(392,126) OK
+h=16 j=10 AP=False collision=True  witness=(732,42) OK
+h=16 j=11 AP=False collision=True  witness=(2946,1374) OK
+h=16 j=12 AP=False collision=True  witness=(828,64) OK
+h=16 j=13 AP=False collision=True  witness=(1124,792) OK
+h=16 j=14 AP=False collision=True  witness=(892,158) OK
+## h=16 poly=0x1002d non-AP all collide, AP none: True  (0.0s)
+h=17 j= 2 AP=True  collision=False witness=(-1,-1) OK
+h=17 j= 3 AP=False collision=True  witness=(1326,928) OK
+h=17 j= 4 AP=False collision=True  witness=(1090,542) OK
+h=17 j= 5 AP=False collision=True  witness=(2300,568) OK
+h=17 j= 6 AP=False collision=True  witness=(1168,546) OK
+h=17 j= 7 AP=False collision=True  witness=(332,174) OK
+h=17 j= 8 AP=False collision=True  witness=(1530,800) OK
+h=17 j= 9 AP=True  collision=False witness=(-1,-1) OK
+h=17 j=10 AP=False collision=True  witness=(332,238) OK
+h=17 j=11 AP=False collision=True  witness=(882,194) OK
+h=17 j=12 AP=False collision=True  witness=(1060,988) OK
+h=17 j=13 AP=False collision=True  witness=(2064,1656) OK
+h=17 j=14 AP=False collision=True  witness=(2054,1920) OK
+h=17 j=15 AP=False collision=True  witness=(4208,2854) OK
+## h=17 poly=0x20009 non-AP all collide, AP none: True  (0.0s)
+h=18 j= 2 AP=True  collision=False witness=(-1,-1) OK
+h=18 j= 3 AP=False collision=True  witness=(1426,986) OK
+h=18 j= 4 AP=False collision=True  witness=(2442,716) OK
+h=18 j= 5 AP=False collision=True  witness=(2904,1630) OK
+h=18 j= 6 AP=False collision=True  witness=(646,406) OK
+h=18 j= 7 AP=False collision=True  witness=(1466,906) OK
+h=18 j= 8 AP=False collision=True  witness=(4674,2668) OK
+h=18 j= 9 AP=False collision=True  witness=(1048,476) OK
+h=18 j=10 AP=False collision=True  witness=(1048,476) OK
+h=18 j=11 AP=False collision=True  witness=(1140,240) OK
+h=18 j=12 AP=False collision=True  witness=(1466,906) OK
+h=18 j=13 AP=False collision=True  witness=(1466,906) OK
+h=18 j=14 AP=False collision=True  witness=(2384,612) OK
+h=18 j=15 AP=False collision=True  witness=(1124,1002) OK
+h=18 j=16 AP=False collision=True  witness=(3318,492) OK
+## h=18 poly=0x40027 non-AP all collide, AP none: True  (0.0s)
+h=19 j= 2 AP=True  collision=False witness=(-1,-1) OK
+h=19 j= 3 AP=False collision=True  witness=(2850,1700) OK
+h=19 j= 4 AP=False collision=True  witness=(1098,584) OK
+h=19 j= 5 AP=False collision=True  witness=(2364,1188) OK
+h=19 j= 6 AP=False collision=True  witness=(304,176) OK
+h=19 j= 7 AP=False collision=True  witness=(4720,2088) OK
+h=19 j= 8 AP=False collision=True  witness=(6262,816) OK
+h=19 j= 9 AP=False collision=True  witness=(4152,2964) OK
+h=19 j=10 AP=True  collision=False witness=(-1,-1) OK
+h=19 j=11 AP=False collision=True  witness=(4802,3458) OK
+h=19 j=12 AP=False collision=True  witness=(1434,822) OK
+h=19 j=13 AP=False collision=True  witness=(5522,2334) OK
+h=19 j=14 AP=False collision=True  witness=(730,298) OK
+h=19 j=15 AP=False collision=True  witness=(2190,476) OK
+h=19 j=16 AP=False collision=True  witness=(2726,1432) OK
+h=19 j=17 AP=False collision=True  witness=(1532,916) OK
+## h=19 poly=0x80027 non-AP all collide, AP none: True  (0.0s)
+h=20 j= 2 AP=True  collision=False witness=(-1,-1) OK
+h=20 j= 3 AP=False collision=True  witness=(8886,2446) OK
+h=20 j= 4 AP=False collision=True  witness=(2372,1468) OK
+h=20 j= 5 AP=False collision=True  witness=(2814,1166) OK
+h=20 j= 6 AP=False collision=True  witness=(1232,900) OK
+h=20 j= 7 AP=False collision=True  witness=(5756,3688) OK
+h=20 j= 8 AP=False collision=True  witness=(8268,8082) OK
+h=20 j= 9 AP=False collision=True  witness=(2384,1576) OK
+h=20 j=10 AP=False collision=True  witness=(2274,1402) OK
+h=20 j=11 AP=False collision=True  witness=(2274,1402) OK
+h=20 j=12 AP=False collision=True  witness=(2980,1612) OK
+h=20 j=13 AP=False collision=True  witness=(9022,2194) OK
+h=20 j=14 AP=False collision=True  witness=(2660,1876) OK
+h=20 j=15 AP=False collision=True  witness=(4904,3810) OK
+h=20 j=16 AP=False collision=True  witness=(2176,982) OK
+h=20 j=17 AP=False collision=True  witness=(1714,308) OK
+h=20 j=18 AP=False collision=True  witness=(5946,3642) OK
+## h=20 poly=0x100009 non-AP all collide, AP none: True  (0.0s)
+h=21 j= 2 AP=True  collision=False witness=(-1,-1) OK
+h=21 j= 3 AP=False collision=True  witness=(4206,2510) OK
+h=21 j= 4 AP=False collision=True  witness=(5268,3068) OK
+h=21 j= 5 AP=False collision=True  witness=(4342,2674) OK
+h=21 j= 6 AP=False collision=True  witness=(4496,3880) OK
+h=21 j= 7 AP=False collision=True  witness=(5106,2862) OK
+h=21 j= 8 AP=False collision=True  witness=(1536,480) OK
+h=21 j= 9 AP=False collision=True  witness=(1350,230) OK
+h=21 j=10 AP=False collision=True  witness=(4008,72) OK
+h=21 j=11 AP=True  collision=False witness=(-1,-1) OK
+h=21 j=12 AP=False collision=True  witness=(5034,3778) OK
+h=21 j=13 AP=False collision=True  witness=(8634,3280) OK
+h=21 j=14 AP=False collision=True  witness=(1246,392) OK
+h=21 j=15 AP=False collision=True  witness=(5062,3576) OK
+h=21 j=16 AP=False collision=True  witness=(2366,1274) OK
+h=21 j=17 AP=False collision=True  witness=(9040,4250) OK
+h=21 j=18 AP=False collision=True  witness=(4796,2402) OK
+h=21 j=19 AP=False collision=True  witness=(8512,5488) OK
+## h=21 poly=0x200005 non-AP all collide, AP none: True  (0.1s)
+h=22 j= 2 AP=True  collision=False witness=(-1,-1) OK
+h=22 j= 3 AP=False collision=True  witness=(4558,3020) OK
+h=22 j= 4 AP=False collision=True  witness=(4608,1572) OK
+h=22 j= 5 AP=False collision=True  witness=(3020,1612) OK
+h=22 j= 6 AP=False collision=True  witness=(4406,4034) OK
+h=22 j= 7 AP=False collision=True  witness=(11810,6580) OK
+h=22 j= 8 AP=False collision=True  witness=(6184,694) OK
+h=22 j= 9 AP=False collision=True  witness=(9790,2244) OK
+h=22 j=10 AP=False collision=True  witness=(9144,6542) OK
+h=22 j=11 AP=False collision=True  witness=(5410,3866) OK
+h=22 j=12 AP=False collision=True  witness=(5410,3866) OK
+h=22 j=13 AP=False collision=True  witness=(404,102) OK
+h=22 j=14 AP=False collision=True  witness=(4222,1356) OK
+h=22 j=15 AP=False collision=True  witness=(2334,974) OK
+h=22 j=16 AP=False collision=True  witness=(10098,4750) OK
+h=22 j=17 AP=False collision=True  witness=(3756,484) OK
+h=22 j=18 AP=False collision=True  witness=(8766,116) OK
+h=22 j=19 AP=False collision=True  witness=(4312,800) OK
+h=22 j=20 AP=False collision=True  witness=(2664,1820) OK
+## h=22 poly=0x400003 non-AP all collide, AP none: True  (0.1s)
+h=23 j= 2 AP=True  collision=False witness=(-1,-1) OK
+h=23 j= 3 AP=False collision=True  witness=(9012,4814) OK
+h=23 j= 4 AP=False collision=True  witness=(12358,470) OK
+h=23 j= 5 AP=False collision=True  witness=(10660,1884) OK
+h=23 j= 6 AP=False collision=True  witness=(16908,2012) OK
+h=23 j= 7 AP=False collision=True  witness=(16978,13732) OK
+h=23 j= 8 AP=False collision=True  witness=(12812,1574) OK
+h=23 j= 9 AP=False collision=True  witness=(11600,8166) OK
+h=23 j=10 AP=False collision=True  witness=(24996,7690) OK
+h=23 j=11 AP=False collision=True  witness=(1504,872) OK
+h=23 j=12 AP=True  collision=False witness=(-1,-1) OK
+h=23 j=13 AP=False collision=True  witness=(8876,4770) OK
+h=23 j=14 AP=False collision=True  witness=(13882,80) OK
+h=23 j=15 AP=False collision=True  witness=(4508,1338) OK
+h=23 j=16 AP=False collision=True  witness=(9404,7262) OK
+h=23 j=17 AP=False collision=True  witness=(10828,5530) OK
+h=23 j=18 AP=False collision=True  witness=(20304,7362) OK
+h=23 j=19 AP=False collision=True  witness=(9954,3116) OK
+h=23 j=20 AP=False collision=True  witness=(9578,3500) OK
+h=23 j=21 AP=False collision=True  witness=(4696,2234) OK
+## h=23 poly=0x800021 non-AP all collide, AP none: True  (0.3s)
+h=24 j= 2 AP=True  collision=False witness=(-1,-1) OK
+h=24 j= 3 AP=False collision=True  witness=(16708,2452) OK
+h=24 j= 4 AP=False collision=True  witness=(19236,8144) OK
+h=24 j= 5 AP=False collision=True  witness=(5720,132) OK
+h=24 j= 6 AP=False collision=True  witness=(17098,7964) OK
+h=24 j= 7 AP=False collision=True  witness=(2672,1028) OK
+h=24 j= 8 AP=False collision=True  witness=(9188,5256) OK
+h=24 j= 9 AP=False collision=True  witness=(8830,7234) OK
+h=24 j=10 AP=False collision=True  witness=(8440,3552) OK
+h=24 j=11 AP=False collision=True  witness=(17700,3006) OK
+h=24 j=12 AP=False collision=True  witness=(2676,462) OK
+h=24 j=13 AP=False collision=True  witness=(2676,462) OK
+h=24 j=14 AP=False collision=True  witness=(4368,3806) OK
+h=24 j=15 AP=False collision=True  witness=(15014,1464) OK
+h=24 j=16 AP=False collision=True  witness=(17040,15818) OK
+h=24 j=17 AP=False collision=True  witness=(25288,5374) OK
+h=24 j=18 AP=False collision=True  witness=(8766,7242) OK
+h=24 j=19 AP=False collision=True  witness=(35210,30684) OK
+h=24 j=20 AP=False collision=True  witness=(17672,12714) OK
+h=24 j=21 AP=False collision=True  witness=(17924,10106) OK
+h=24 j=22 AP=False collision=True  witness=(8204,1676) OK
+## h=24 poly=0x100001b non-AP all collide, AP none: True  (0.3s)
+h=25 j= 2 AP=True  collision=False witness=(-1,-1) OK
+h=25 j= 3 AP=False collision=True  witness=(16736,14254) OK
+h=25 j= 4 AP=False collision=True  witness=(14948,1218) OK
+h=25 j= 5 AP=False collision=True  witness=(23894,10104) OK
+h=25 j= 6 AP=False collision=True  witness=(26234,3842) OK
+h=25 j= 7 AP=False collision=True  witness=(33162,10180) OK
+h=25 j= 8 AP=False collision=True  witness=(19750,7070) OK
+h=25 j= 9 AP=False collision=True  witness=(26304,4908) OK
+h=25 j=10 AP=False collision=True  witness=(17854,710) OK
+h=25 j=11 AP=False collision=True  witness=(9588,4378) OK
+h=25 j=12 AP=False collision=True  witness=(18806,1014) OK
+h=25 j=13 AP=True  collision=False witness=(-1,-1) OK
+h=25 j=14 AP=False collision=True  witness=(12700,3198) OK
+h=25 j=15 AP=False collision=True  witness=(2472,66) OK
+h=25 j=16 AP=False collision=True  witness=(26904,672) OK
+h=25 j=17 AP=False collision=True  witness=(35472,5370) OK
+h=25 j=18 AP=False collision=True  witness=(23338,12838) OK
+h=25 j=19 AP=False collision=True  witness=(34654,9758) OK
+h=25 j=20 AP=False collision=True  witness=(18828,15018) OK
+h=25 j=21 AP=False collision=True  witness=(18836,16116) OK
+h=25 j=22 AP=False collision=True  witness=(18356,5324) OK
+h=25 j=23 AP=False collision=True  witness=(9450,7204) OK
+## h=25 poly=0x2000009 non-AP all collide, AP none: True  (1.6s)
+h=26 j= 2 AP=True  collision=False witness=(-1,-1) OK
+h=26 j= 3 AP=False collision=True  witness=(6780,470) OK
+h=26 j= 4 AP=False collision=True  witness=(16644,6750) OK
+h=26 j= 5 AP=False collision=True  witness=(25272,1970) OK
+h=26 j= 6 AP=False collision=True  witness=(17822,7392) OK
+h=26 j= 7 AP=False collision=True  witness=(18276,5290) OK
+h=26 j= 8 AP=False collision=True  witness=(43548,17798) OK
+h=26 j= 9 AP=False collision=True  witness=(39554,22240) OK
+h=26 j=10 AP=False collision=True  witness=(45482,24698) OK
+h=26 j=11 AP=False collision=True  witness=(16694,12764) OK
+h=26 j=12 AP=False collision=True  witness=(28196,7056) OK
+h=26 j=13 AP=False collision=True  witness=(25022,6874) OK
+h=26 j=14 AP=False collision=True  witness=(25022,6874) OK
+h=26 j=15 AP=False collision=True  witness=(44776,27232) OK
+h=26 j=16 AP=False collision=True  witness=(22488,2788) OK
+h=26 j=17 AP=False collision=True  witness=(35002,29258) OK
+h=26 j=18 AP=False collision=True  witness=(69880,32948) OK
+h=26 j=19 AP=False collision=True  witness=(2280,580) OK
+h=26 j=20 AP=False collision=True  witness=(51432,10652) OK
+h=26 j=21 AP=False collision=True  witness=(4220,3164) OK
+h=26 j=22 AP=False collision=True  witness=(22710,10524) OK
+h=26 j=23 AP=False collision=True  witness=(37192,14406) OK
+h=26 j=24 AP=False collision=True  witness=(16458,7072) OK
+## h=26 poly=0x4000047 non-AP all collide, AP none: True  (1.7s)
+h=27 j= 2 AP=True  collision=False witness=(-1,-1) OK
+h=27 j= 3 AP=False collision=True  witness=(20072,4662) OK
+h=27 j= 4 AP=False collision=True  witness=(49840,13944) OK
+h=27 j= 5 AP=False collision=True  witness=(38324,31870) OK
+h=27 j= 6 AP=False collision=True  witness=(12202,7216) OK
+h=27 j= 7 AP=False collision=True  witness=(37330,21326) OK
+h=27 j= 8 AP=False collision=True  witness=(33092,7950) OK
+h=27 j= 9 AP=False collision=True  witness=(35526,29846) OK
+h=27 j=10 AP=False collision=True  witness=(49642,6246) OK
+h=27 j=11 AP=False collision=True  witness=(68408,61448) OK
+h=27 j=12 AP=False collision=True  witness=(47062,18916) OK
+h=27 j=13 AP=False collision=True  witness=(26328,3910) OK
+h=27 j=14 AP=True  collision=False witness=(-1,-1) OK
+h=27 j=15 AP=False collision=True  witness=(33644,21394) OK
+h=27 j=16 AP=False collision=True  witness=(45910,18208) OK
+h=27 j=17 AP=False collision=True  witness=(67706,49338) OK
+h=27 j=18 AP=False collision=True  witness=(83446,50086) OK
+h=27 j=19 AP=False collision=True  witness=(65628,28554) OK
+h=27 j=20 AP=False collision=True  witness=(42014,4758) OK
+h=27 j=21 AP=False collision=True  witness=(56508,8878) OK
+h=27 j=22 AP=False collision=True  witness=(16658,9562) OK
+h=27 j=23 AP=False collision=True  witness=(40964,28862) OK
+h=27 j=24 AP=False collision=True  witness=(42754,17312) OK
+h=27 j=25 AP=False collision=True  witness=(75516,55868) OK
+## h=27 poly=0x8000027 non-AP all collide, AP none: True  (7.1s)

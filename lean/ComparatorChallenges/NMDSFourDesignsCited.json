@@ -1,0 +1,14 @@
+{
+  "challenge_module": "ComparatorChallenges.NMDSFourDesignsChallenge",
+  "solution_module": "ComparatorChallenges.NMDSFourDesignsSolution",
+  "theorem_names": [
+    "NMDSFourDesigns.prop_4_1",
+    "NMDSFourDesigns.prop_4_1_tau4_schur",
+    "NMDSFourDesigns.prop_4_1_3_schur",
+    "NMDSFourDesigns.lem_4_2",
+    "NMDSFourDesigns.thm_1_2",
+    "NMDSFourDesigns.cor_4_4"
+  ],
+  "permitted_axioms": ["propext", "Quot.sound", "Classical.choice", "NMDSFourDesigns.Cited.bialternant", "NMDSFourDesigns.Cited.overgroupProperty"],
+  "enable_nanoda": false
+}

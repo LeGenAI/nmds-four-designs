@@ -1,0 +1,9 @@
+q=32 D_4 (tau=4): 120 triples; transversal distribution {4: 120, 5: 240, 6: 960, 7: 1590, 8: 1680, 9: 570}; PGammaL-orbits on blocks (length, stabiliser, triples): [(32736, 5, 120)]; pairing through {0,1,inf,alpha} induced by PGammaL: True
+q=32 D_sigma (tau=8): 120 triples; transversal distribution {4: 120, 5: 240, 6: 930, 7: 1710, 8: 1530, 9: 630}; PGammaL-orbits on blocks (length, stabiliser, triples): [(32736, 5, 120)]; pairing through {0,1,inf,alpha} induced by PGammaL: False
+q=32 uncovered pairs identical for both designs: True
+q=128 D_4 (tau=4): 2520 triples; transversal distribution {4: 378, 5: 1260, 6: 15624, 7: 107730, 8: 828198, 9: 1997730}; PGammaL-orbits on blocks (length, stabiliser, triples): [(14679168, 1, 840), (14679168, 1, 840), (14679168, 1, 840)]; pairing through {0,1,inf,alpha} induced by PGammaL: True
+q=128 D_sigma (tau=16): 2520 triples; transversal distribution {4: 378, 5: 630, 6: 12264, 7: 121590, 8: 813078, 9: 2002980}; PGammaL-orbits on blocks (length, stabiliser, triples): [(14679168, 1, 840), (14679168, 1, 840), (14679168, 1, 840)]; pairing through {0,1,inf,alpha} induced by PGammaL: False
+q=128 uncovered pairs identical for both designs: True
+q=512 D_4 (tau=4): 42840 triples; transversal distribution {4: 1512, 5: 5094, 6: 242460, 7: 2086884, 8: 75400956, 9: 823745214}; pairing through {0,1,inf,alpha} induced by PGammaL: True
+q=512 D_sigma (tau=32): 42840 triples; transversal distribution {4: 1512, 5: 2178, 6: 132246, 7: 2433942, 8: 75049146, 9: 823863096}; pairing through {0,1,inf,alpha} induced by PGammaL: False
+q=512 uncovered pairs identical for both designs: True

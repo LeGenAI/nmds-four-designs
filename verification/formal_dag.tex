@@ -1,0 +1,73 @@
+\documentclass[border=6pt]{standalone}
+\usepackage{amsmath,amssymb}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta}
+\newcommand{\cC}{\mathcal C}\newcommand{\cD}{\mathcal D}
+\newcommand{\PGL}{\mathrm{PGL}}\newcommand{\PGaL}{\mathrm{P\Gamma L}}\DeclareMathOperator{\Aut}{Aut}
+\begin{document}
+\begin{minipage}{22.8cm}
+\centering
+\definecolor{SecTwo}{HTML}{5C6F8A}\definecolor{SecThree}{HTML}{2E7D5B}\definecolor{SecFour}{HTML}{B5651D}%
+\definecolor{SecFive}{HTML}{6A4C93}%
+\begin{tikzpicture}[x=1cm,y=1cm,font=\fontsize{8}{9.4}\selectfont,
+  box/.style={rectangle,rounded corners=2pt,align=flush center,text width=2.5cm,minimum height=1.2cm,inner sep=2.5pt,
+    line width=.6pt,execute at begin node={\thinmuskip=3mu\medmuskip=4mu\thickmuskip=5mu}},
+  arr/.style={-{Stealth[length=1.8mm,width=1.3mm]},line width=.6pt,draw=black!60,rounded corners=2pt},
+  astmark/.style={anchor=south west,inner sep=0.6pt,font=\fontsize{9}{9}\selectfont}]
+\fill[black!4,rounded corners=4pt] (-1.64,2.05) rectangle (20.34,-1.06);
+\node[anchor=north west,inner sep=0pt,font=\fontsize{8.5}{10}\selectfont\itshape,text=black!65] at (-1.44,1.89) {the new family};
+\fill[black!4,rounded corners=4pt] (-1.64,-2.15) rectangle (8.84,-6.80);
+\node[anchor=north west,inner sep=0pt,font=\fontsize{8.5}{10}\selectfont\itshape,text=black!65] at (-1.44,-2.31) {comparison with $\cD_4$};
+\fill[black!4,rounded corners=4pt] (9.86,-2.15) rectangle (20.34,-6.80);
+\node[anchor=north east,inner sep=0pt,font=\fontsize{8.5}{10}\selectfont\itshape,text=black!65] at (20.14,-2.31) {uniqueness};
+\node[box,draw=SecTwo,line width=.6pt,fill=SecTwo!8] (A) at (0.00,0.00) {\textbf{Lemmas 2.5, 2.8}\\$\sigma$; action of\\$\PGaL(2,q)$};
+\node[box,draw=SecThree,line width=.6pt,fill=SecThree!8] (B) at (3.60,0.00) {\textbf{Lemmas 3.1, 3.3}\\\textbf{Corollary 3.2}\\zeros of $W_\sigma$};
+\node[box,draw=SecThree,line width=.6pt,fill=SecThree!8] (C) at (7.20,0.00) {\textbf{Props. 3.4, 3.5}\\\textbf{Equation (3)}\\blocks through\\a $4$-set};
+\node[box,draw=SecThree,line width=1.2pt,fill=SecThree!8] (D) at (11.50,0.00) {\textbf{Theorem 1.1}\\\textbf{parts (1), (2)}\\near-MDS codes;\\$4$-design $\cD_\sigma$};
+\node[box,draw=SecThree,line width=.6pt,fill=SecThree!8] (E) at (15.10,0.00) {\textbf{Theorem 3.7}\\\textbf{Corollary 3.8}\\weight shells\\and weights};
+\node[box,draw=SecThree,line width=1.2pt,fill=SecThree!8] (F) at (18.70,0.00) {\textbf{Theorem 1.1(3)}\\\textbf{Proposition 3.9}\\\textbf{Equation (1)}\\cyclic codes;\\$\cD_4$ of Tang--Ding};
+\node[box,draw=black!45,dashed,fill=black!3,text=black!75] (M) at (0.00,-3.40) {\itshape bialternant\\formula {[Mac95]}};
+\node[box,draw=SecFour,line width=.6pt,fill=SecFour!8] (G) at (3.60,-3.40) {\textbf{Props. 4.1, 6.1}\\block conditions;\\blocks of $\cD_4$};
+\node[astmark] at ([xshift=-0.4pt,yshift=-1.6pt]G.north east) {$\ast$};
+\node[box,draw=SecFour,line width=.6pt,fill=SecFour!8] (H) at (7.20,-3.40) {\textbf{Theorem 4.5}\\\textbf{Proposition 4.3}\\$\cD_\sigma\cap\cD_4=\emptyset$};
+\node[box,draw=SecFive,line width=1.2pt,fill=SecFive!8] (T) at (11.50,-3.40) {\textbf{Theorem 5.9}\\\textbf{Theorem 1.3}\\the two families\\are the only ones};
+\node[astmark] at ([xshift=-0.4pt,yshift=-1.6pt]T.north east) {$\ast$};
+\node[box,draw=SecFive,line width=.6pt,fill=SecFive!8] (S) at (15.10,-3.40) {\textbf{Lemmas 5.5--5.8}\\twists that are\\not near-MDS};
+\node[astmark] at ([xshift=-0.4pt,yshift=-1.6pt]S.north east) {$\ast$};
+\node[box,draw=black!45,dashed,fill=black!3,text=black!75] (Y) at (18.70,-3.40) {\itshape linearised\\polynomials\\{[GQ09, BZ20]}};
+\node[box,draw=black!45,dashed,fill=black!3,text=black!75] (N) at (0.00,-5.90) {\itshape overgroups of\\$\PGL(2,q)$\\{[DM96, Cam81]}};
+\node[box,draw=SecFour,line width=.6pt,fill=SecFour!8] (I) at (3.60,-5.90) {\textbf{Lemma 4.2}\\$\Aut(\cD)=\PGaL(2,q)$};
+\node[astmark] at ([xshift=-0.4pt,yshift=-1.6pt]I.north east) {$\ast$};
+\node[box,draw=SecFour,line width=1.2pt,fill=SecFour!8] (J) at (7.20,-5.90) {\textbf{Theorem 1.2}\\\textbf{Corollary 4.4}\\$\cD_\sigma\not\cong\cD_4$};
+\node[astmark] at ([xshift=-0.4pt,yshift=-1.6pt]J.north east) {$\ast$};
+\node[box,draw=black!45,dashed,fill=black!3,text=black!75] (K) at (11.50,-5.90) {\itshape certificate of\\Section 5.3};
+\node[box,draw=SecFive,line width=.6pt,fill=SecFive!8] (U) at (15.10,-5.90) {\textbf{Lemmas 5.1--5.3}\\\textbf{Proposition 5.4}\\invariant codes\\are twists};
+\node[astmark] at ([xshift=-0.4pt,yshift=-1.6pt]U.north east) {$\ast$};
+\node[box,draw=black!45,dashed,fill=black!3,text=black!75] (X) at (18.70,-5.90) {\itshape invariant codes\\{[DTT21]}};
+\draw[arr] (A) -- (B);
+\draw[arr] (B) -- (C);
+\draw[arr] (C) -- (D);
+\draw[arr] (D) -- (E);
+\draw[arr] ([xshift=6mm]C.north) |- (18.70,1.65) -- (F.north);
+\draw[arr] (C) -- (H);
+\draw[arr] (M) -- (G);
+\draw[arr] (G) -- (H);
+\draw[arr] (H) -- (J);
+\draw[arr] (N) -- (I);
+\draw[arr] (I) -- (J);
+\draw[arr] (D) -- (T);
+\draw[arr] (H) -- (T);
+\draw[arr] ([yshift=3mm]S.west) -- ([yshift=3mm]T.east);
+\draw[arr] (Y) -- (S);
+\draw[arr] (K) -- (T);
+\draw[arr] (U.west) -- (13.30,-5.90) -- (13.30,-3.70) -- ([yshift=-3mm]T.east);
+\draw[arr] (X) -- (U);
+\end{tikzpicture}
+
+\medskip
+\raggedright
+{\fontsize{8}{9.6}\selectfont \textbf{Figure 4.} Dependencies among the formal proofs of \emph{A second infinite family of near-MDS
+codes holding $4$-designs} (Figure 4; legend in Section 7.2). All 59 Lean statements are certified by the
+Lean Comparator, run 20261128-section5b.\par}
+\end{minipage}
+\end{document}

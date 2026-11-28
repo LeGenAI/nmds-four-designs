@@ -1,0 +1,10 @@
+q=32 d=0 (Frobenius orbit size 1): 0 six-dim submodules, 0 near-MDS
+q=32 d=1 (Frobenius orbit size 5): 0 six-dim submodules, 0 near-MDS
+  d=3: NMDS=True 4-design=True lambdas=[12]
+q=32 d=3 (Frobenius orbit size 5): 1 six-dim submodules, 1 near-MDS
+  d=5: NMDS=True 4-design=True lambdas=[12]
+q=32 d=5 (Frobenius orbit size 5): 2 six-dim submodules, 1 near-MDS
+q=32 d=7 (Frobenius orbit size 5): 0 six-dim submodules, 0 near-MDS
+q=32 d=11 (Frobenius orbit size 5): 0 six-dim submodules, 0 near-MDS
+q=32 d=15 (Frobenius orbit size 5): 0 six-dim submodules, 0 near-MDS
+## q=32: 3 six-dim invariant codes up to Frobenius; near-MDS: [(3, True, [12]), (5, True, [12])]

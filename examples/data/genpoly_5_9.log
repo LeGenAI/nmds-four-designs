@@ -1,0 +1,6 @@
+q=32 Tang-Ding s=2: closed form = product of (x - beta^j): True; coefficients in GF(q): True; six distinct (q+1)-th roots of unity: True; n_k of <G_s> equal to those of D_4: True
+q=32 C_sigma^perp s=4: closed form = product of (x - beta^j): True; coefficients in GF(q): True; six distinct (q+1)-th roots of unity: True; n_k of <G_s> equal to those of D_8: True
+q=128 Tang-Ding s=2: closed form = product of (x - beta^j): True; coefficients in GF(q): True; six distinct (q+1)-th roots of unity: True; n_k of <G_s> equal to those of D_4: True
+q=128 C_sigma^perp s=8: closed form = product of (x - beta^j): True; coefficients in GF(q): True; six distinct (q+1)-th roots of unity: True; n_k of <G_s> equal to those of D_16: True
+q=512 Tang-Ding s=2: closed form = product of (x - beta^j): True; coefficients in GF(q): True; six distinct (q+1)-th roots of unity: True
+q=512 C_sigma^perp s=16: closed form = product of (x - beta^j): True; coefficients in GF(q): True; six distinct (q+1)-th roots of unity: True

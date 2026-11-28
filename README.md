@@ -1,0 +1,60 @@
+# A second infinite family of near-MDS codes holding 4-designs: formalisation, certificate and programs
+
+Companion repository of the paper
+
+> J.-H. Baek and J.-L. Kim, *A second infinite family of near-MDS codes holding 4-designs*.
+
+For `q = 2^h` with `h >= 5` odd, the paper shows that the cyclic code of length `q+1` over `F_q` with zeros
+`beta^(±(s-1)), beta^(±s), beta^(±(s+1))`, `s = 2^((h-1)/2)`, is near-MDS and that its minimum-weight codewords hold
+`4-(q+1, 6, (q-8)/2)` designs, not isomorphic to those of Tang and Ding (`s = 2`).
+
+| folder | content | paper |
+|---|---|---|
+| `lean/` | Lean 4 formalisation (59 statements), Comparator challenge, solution and suites | all numbered results |
+| `verification/` | Comparator receipts of run `20261128-section5b`, dependency DAG of the formal proofs | Section 7.2, Figure 4 |
+| `twists/` | certificate for `h <= 100` and the programs that produce and check it | Theorem 1.3, Section 5.3 |
+| `examples/` | programs and data for the tables, figures and examples | Equation (1), Section 6 |
+
+## Formal verification (`lean/`)
+
+Lean `v4.29.0-rc6`, Mathlib `1ea3462986d06c85c98fb18c10082274043405e4`. In `lean/`:
+
+```
+lake exe cache get
+lake build
+lake env lean ComparatorChallenges/NMDSFourDesignsAudit.lean   # axioms of every statement
+```
+
+The statements are in `lean/ComparatorChallenges/NMDSFourDesignsChallenge.lean`, written to follow the paper, and are
+named after the paper's numbering (`lem_3_1` is Lemma 3.1, `thm_1_1_2` is Theorem 1.1(2); `eq_3_1` is equation (3)).
+All 59 were certified by the Lean Comparator (kernel replay; the proved statements coincide with the challenge and
+use only permitted axioms): 48 use only the standard axioms. Cited theorems that are not in Mathlib, and the
+certificate of Section 5.3, are named axioms, one for each: in `Cited.lean` the bialternant formula and the overgroups
+of `PGL(2,q)` (which rest on the classification of finite simple groups), used by 6 statements of Section 4; in
+`CitedUnique.lean` Ding-Tang-Tonchev [DTT21, Thm 11], Gow-Quinlan [GQ09] and Bartoli-Zhou [BZ20, Thm 3.2, Rem 3.3],
+and in `Computed.lean` the certificate (checked by `twists/scripts/verify_certificate.py`), used by 5 statements of
+Section 5 and Theorem 1.3. Lemma 4.2, Theorem 1.2 and Corollary 4.4 are also certified with the overgroup property as
+a hypothesis. See `lean/README.md` and `verification/CERTIFICATES.md`.
+
+Not formalised: the computations of Section 6 (tables, figures, invariants), Remark 5.10 and the remarks between
+numbered results. Proposition 3.9 identifies `D_4` (the dependent 6-sets of `C_4`) formally with the design of Tang
+and Ding.
+
+## Certificate for `h <= 100` (`twists/`)
+
+```
+cd twists/scripts
+python3 -I verify_certificate.py ../data/witnesses_5_100.json 5 100
+```
+
+checks every entry of the certificate independently (Rabin's irreducibility test for each modulus, independence of the
+roots, vanishing of the trinomials, no missing pair). `witness.py` produces it and `collide.py` treats `h <= 27`
+exhaustively (needs `numba`); `uniqueness/` contains the direct checks of Section 5.3.
+
+## Examples (`examples/`)
+
+Python 3 with `numpy`. See `examples/README.md`.
+
+## Licence
+
+Apache License 2.0 (`LICENSE`).

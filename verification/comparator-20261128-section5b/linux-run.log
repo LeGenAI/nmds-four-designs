@@ -1,0 +1,1445 @@
+### environment
+2026-11-28T06:19:28Z
+Linux 7.0.0-38-generic x86_64 GNU/Linux
+Lean (version 4.29.0-rc6, x86_64-unknown-linux-gnu, commit 00659f8e6071d7e46131ed643bf8003b99b044e9, Release)
+1b7b27b0233fd75672eeb777fec1c35257f1fb111acbb9cbcb2d0674a7b2c154  .comparator-bin/comparator
+6ada66a06669e8994e174a7271af2db636308e55a0d6ec896cc7d326b46727f6  .comparator-bin/landrun
+293e221ed1b515de1aeaf06d2fe8f3f919f0b75f1e4d3b228f43f53d576501ea  .comparator-bin/lean4export
+c0c5a52d2aff92b457c3e5ed4a68c1ebc5795809
+1ea3462986d06c85c98fb18c10082274043405e4
+### sources before
+CodingTheoryLib/core/theory/DesignEnergyDefs.lean: 성공
+CodingTheoryLib/research/NMDSFourDesigns/Aut.lean: 성공
+CodingTheoryLib/research/NMDSFourDesigns/Blocks.lean: 성공
+CodingTheoryLib/research/NMDSFourDesigns/BlocksSchur.lean: 성공
+CodingTheoryLib/research/NMDSFourDesigns/Cited.lean: 성공
+CodingTheoryLib/research/NMDSFourDesigns/CitedUnique.lean: 성공
+CodingTheoryLib/research/NMDSFourDesigns/Closed.lean: 성공
+CodingTheoryLib/research/NMDSFourDesigns/Codes.lean: 성공
+CodingTheoryLib/research/NMDSFourDesigns/Computed.lean: 성공
+CodingTheoryLib/research/NMDSFourDesigns/Cyclic.lean: 성공
+CodingTheoryLib/research/NMDSFourDesigns/Defs.lean: 성공
+CodingTheoryLib/research/NMDSFourDesigns/DefsUnique.lean: 성공
+CodingTheoryLib/research/NMDSFourDesigns/Differ.lean: 성공
+CodingTheoryLib/research/NMDSFourDesigns/Disjoint.lean: 성공
+CodingTheoryLib/research/NMDSFourDesigns/FiveSets.lean: 성공
+CodingTheoryLib/research/NMDSFourDesigns/FiveSetsCover.lean: 성공
+CodingTheoryLib/research/NMDSFourDesigns/FiveSetsSigma.lean: 성공
+CodingTheoryLib/research/NMDSFourDesigns/FiveSetsTau4.lean: 성공
+CodingTheoryLib/research/NMDSFourDesigns/Forms.lean: 성공
+CodingTheoryLib/research/NMDSFourDesigns/GenPoly.lean: 성공
+CodingTheoryLib/research/NMDSFourDesigns/Induced.lean: 성공
+CodingTheoryLib/research/NMDSFourDesigns/Invariance.lean: 성공
+CodingTheoryLib/research/NMDSFourDesigns/Main.lean: 성공
+CodingTheoryLib/research/NMDSFourDesigns/MainCore.lean: 성공
+CodingTheoryLib/research/NMDSFourDesigns/NonIso.lean: 성공
+CodingTheoryLib/research/NMDSFourDesigns/NonIsoCore.lean: 성공
+CodingTheoryLib/research/NMDSFourDesigns/Pencil.lean: 성공
+CodingTheoryLib/research/NMDSFourDesigns/Schur.lean: 성공
+CodingTheoryLib/research/NMDSFourDesigns/Sextic.lean: 성공
+CodingTheoryLib/research/NMDSFourDesigns/Shells.lean: 성공
+CodingTheoryLib/research/NMDSFourDesigns/Sigma.lean: 성공
+CodingTheoryLib/research/NMDSFourDesigns/Stable.lean: 성공
+CodingTheoryLib/research/NMDSFourDesigns/TangDing.lean: 성공
+CodingTheoryLib/research/NMDSFourDesigns/Transport.lean: 성공
+CodingTheoryLib/research/NMDSFourDesigns/Twisted.lean: 성공
+CodingTheoryLib/research/NMDSFourDesigns/Twists.lean: 성공
+CodingTheoryLib/research/NMDSFourDesigns/TwistsMain.lean: 성공
+CodingTheoryLib/research/NMDSFourDesigns/WeightDistribution.lean: 성공
+CodingTheoryLib/research/NMDSFourDesigns/Weights.lean: 성공
+CodingTheoryLib/research/NMDSFourDesigns/ZeroSets.lean: 성공
+CodingTheoryLib/research/NMDSFourDesigns/Zeros.lean: 성공
+ComparatorChallenges/NMDSFourDesignsAudit.lean: 성공
+ComparatorChallenges/NMDSFourDesignsChallenge.lean: 성공
+ComparatorChallenges/NMDSFourDesignsSolution.lean: 성공
+ComparatorChallenges/NMDSFourDesigns.json: 성공
+ComparatorChallenges/NMDSFourDesignsCited.json: 성공
+ComparatorChallenges/NMDSFourDesignsSection5.json: 성공
+### build
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: CodingTheoryLib/research/NMDSFourDesigns/Twisted.lean:232:40: This simp argument is unused:
+  Matrix.head_cons
+
+Hint: Omit it from the simp argument list.
+  simp only [Matrix.cons_val_one, M̵a̵t̵r̵i̵x̵.̵h̵e̵a̵d̵_̵c̵o̵n̵s̵,̵ ̵ne_eq, not_true_eq_false, if_false, Matrix.cons_val_zero,
+  ̲  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲one_pow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: CodingTheoryLib/research/NMDSFourDesigns/Twisted.lean:249:40: This simp argument is unused:
+  Matrix.head_cons
+
+Hint: Omit it from the simp argument list.
+  simp only [Matrix.cons_val_one, M̵a̵t̵r̵i̵x̵.̵h̵e̵a̵d̵_̵c̵o̵n̵s̵,̵ ̵ne_eq, one_ne_zero, not_false_eq_true, if_true, one_pow,
+  ̲  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲Matrix.cons_val_zero, div_one, one_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [8241/8242] Built CodingTheoryLib.research.NMDSFourDesigns.TwistsMain (3.7s)
+✔ [8242/8242] Built ComparatorChallenges.NMDSFourDesignsSolution (6.8s)
+Build completed successfully (8242 jobs).
+### axioms
+warning: manifest out of date: git revision of dependency 'mathlib' changed; use `lake update mathlib` to update it
+'NMDSFourDesigns.lem_2_5_arith' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NMDSFourDesigns.lem_2_5_field' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NMDSFourDesigns.lem_2_8_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NMDSFourDesigns.lem_2_8_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NMDSFourDesigns.lem_2_8_2_stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NMDSFourDesigns.lem_3_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NMDSFourDesigns.cor_3_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NMDSFourDesigns.lem_3_3_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NMDSFourDesigns.lem_3_3_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NMDSFourDesigns.prop_3_4_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NMDSFourDesigns.prop_3_4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NMDSFourDesigns.prop_3_4_4_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NMDSFourDesigns.eq_3_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NMDSFourDesigns.eq_3_1_members' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NMDSFourDesigns.prop_3_5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NMDSFourDesigns.prop_3_5_N5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NMDSFourDesigns.thm_1_1_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NMDSFourDesigns.thm_1_1_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NMDSFourDesigns.thm_3_7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NMDSFourDesigns.thm_1_2_of_overgroup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NMDSFourDesigns.cor_4_4_of_overgroup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NMDSFourDesigns.prop_4_1_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NMDSFourDesigns.prop_4_1_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NMDSFourDesigns.prop_4_1_tau4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NMDSFourDesigns.prop_4_1_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NMDSFourDesigns.prop_4_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NMDSFourDesigns.thm_1_1_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NMDSFourDesigns.lem_4_2_of_overgroup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NMDSFourDesigns.prop_4_1' depends on axioms: [propext, Classical.choice, Quot.sound, NMDSFourDesigns.Cited.bialternant]
+'NMDSFourDesigns.prop_4_1_tau4_schur' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ NMDSFourDesigns.Cited.bialternant]
+'NMDSFourDesigns.prop_4_1_3_schur' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ NMDSFourDesigns.Cited.bialternant]
+'NMDSFourDesigns.lem_4_2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ NMDSFourDesigns.Cited.overgroupProperty]
+'NMDSFourDesigns.thm_1_2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ NMDSFourDesigns.Cited.overgroupProperty]
+'NMDSFourDesigns.cor_4_4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ NMDSFourDesigns.Cited.overgroupProperty]
+'NMDSFourDesigns.thm_4_5_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NMDSFourDesigns.thm_4_5_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NMDSFourDesigns.cor_3_8_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NMDSFourDesigns.cor_3_8_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NMDSFourDesigns.prop_4_3_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NMDSFourDesigns.prop_4_3_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NMDSFourDesigns.prop_3_9_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NMDSFourDesigns.prop_3_9_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NMDSFourDesigns.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NMDSFourDesigns.prop_6_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NMDSFourDesigns.lem_5_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NMDSFourDesigns.lem_5_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NMDSFourDesigns.lem_5_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NMDSFourDesigns.prop_5_4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ NMDSFourDesigns.Cited.dtt21Theorem11]
+'NMDSFourDesigns.lem_5_5_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NMDSFourDesigns.lem_5_5_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NMDSFourDesigns.lem_5_5_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NMDSFourDesigns.lem_5_6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NMDSFourDesigns.lem_5_7_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NMDSFourDesigns.lem_5_7_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NMDSFourDesigns.lem_5_8_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NMDSFourDesigns.lem_5_8_2' depends on axioms: [propext, Classical.choice, Quot.sound, NMDSFourDesigns.Cited.gowQuinlan]
+'NMDSFourDesigns.thm_5_9' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ NMDSFourDesigns.Cited.bartoliZhou,
+ NMDSFourDesigns.Computed.trinomialCertificate]
+'NMDSFourDesigns.thm_1_3_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ NMDSFourDesigns.Cited.dtt21Theorem11]
+'NMDSFourDesigns.thm_1_3_2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ NMDSFourDesigns.Cited.bartoliZhou,
+ NMDSFourDesigns.Computed.trinomialCertificate]
+### comparator: standard axioms
+warning: manifest out of date: git revision of dependency 'mathlib' changed; use `lake update mathlib` to update it
+Building ComparatorChallenges.NMDSFourDesignsChallenge
+warning: manifest out of date: git revision of dependency 'mathlib' changed; use `lake update mathlib` to update it
+⚠ [8206/8206] Replayed ComparatorChallenges.NMDSFourDesignsChallenge
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:32:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:40:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:48:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:56:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:74:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:86:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:92:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:99:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:107:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:114:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:128:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:137:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:155:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:166:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:176:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:186:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:212:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:232:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:249:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:257:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:264:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:274:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:286:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:296:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:302:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:309:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:321:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:329:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:343:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:351:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:366:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:380:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:388:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:401:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:409:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:421:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:431:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:439:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:454:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:463:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:471:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:482:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:494:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:514:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:539:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:551:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:566:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:576:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:585:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:591:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:600:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:609:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:619:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:632:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:641:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:648:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:657:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:669:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:678:8: declaration uses `sorry`
+Build completed successfully (8206 jobs).
+Exporting #[NMDSFourDesigns.lem_2_5_arith, NMDSFourDesigns.lem_2_5_field, NMDSFourDesigns.lem_2_8_1, NMDSFourDesigns.lem_2_8_2, NMDSFourDesigns.lem_2_8_2_stable, NMDSFourDesigns.lem_3_1, NMDSFourDesigns.cor_3_2, NMDSFourDesigns.lem_3_3_1, NMDSFourDesigns.lem_3_3_2, NMDSFourDesigns.prop_3_4_1, NMDSFourDesigns.prop_3_4, NMDSFourDesigns.prop_3_4_4_blocks, NMDSFourDesigns.eq_3_1, NMDSFourDesigns.eq_3_1_members, NMDSFourDesigns.prop_3_5, NMDSFourDesigns.prop_3_5_N5, NMDSFourDesigns.thm_1_1_1, NMDSFourDesigns.thm_1_1_2, NMDSFourDesigns.thm_3_7, NMDSFourDesigns.thm_1_2_of_overgroup, NMDSFourDesigns.cor_4_4_of_overgroup, NMDSFourDesigns.prop_4_1_1, NMDSFourDesigns.prop_4_1_2, NMDSFourDesigns.prop_4_1_tau4, NMDSFourDesigns.prop_4_1_3, NMDSFourDesigns.prop_4_3, NMDSFourDesigns.thm_1_1_3, NMDSFourDesigns.lem_4_2_of_overgroup, NMDSFourDesigns.thm_4_5_1, NMDSFourDesigns.thm_4_5_2, NMDSFourDesigns.cor_3_8_1, NMDSFourDesigns.cor_3_8_2, NMDSFourDesigns.prop_4_3_1, NMDSFourDesigns.prop_4_3_2, NMDSFourDesigns.prop_3_9_1, NMDSFourDesigns.prop_3_9_2, NMDSFourDesigns.eq_1, NMDSFourDesigns.prop_6_1, NMDSFourDesigns.lem_5_1, NMDSFourDesigns.lem_5_2, NMDSFourDesigns.lem_5_3, NMDSFourDesigns.lem_5_5_1, NMDSFourDesigns.lem_5_5_2, NMDSFourDesigns.lem_5_5_3, NMDSFourDesigns.lem_5_6, NMDSFourDesigns.lem_5_7_1, NMDSFourDesigns.lem_5_7_2, NMDSFourDesigns.lem_5_8_1, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce] from ComparatorChallenges.NMDSFourDesignsChallenge
+Building ComparatorChallenges.NMDSFourDesignsSolution
+warning: manifest out of date: git revision of dependency 'mathlib' changed; use `lake update mathlib` to update it
+⚠ [8203/8241] Replayed CodingTheoryLib.research.NMDSFourDesigns.Aut
+warning: CodingTheoryLib/research/NMDSFourDesigns/Aut.lean:163:60: unused variable `hkq`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [8204/8241] Replayed CodingTheoryLib.research.NMDSFourDesigns.Blocks
+warning: CodingTheoryLib/research/NMDSFourDesigns/Blocks.lean:34:78: unused variable `hτ`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [8206/8241] Replayed CodingTheoryLib.research.NMDSFourDesigns.BlocksSchur
+warning: CodingTheoryLib/research/NMDSFourDesigns/BlocksSchur.lean:23:5: unused variable `hq`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [8209/8241] Replayed CodingTheoryLib.research.NMDSFourDesigns.Codes
+warning: CodingTheoryLib/research/NMDSFourDesigns/Codes.lean:23:0: automatically included section variable(s) unused in theorem `NMDSFourDesigns.Formal.evalLin_apply`:
+  [Fintype F]
+  [DecidableEq F]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype F] [DecidableEq F] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: CodingTheoryLib/research/NMDSFourDesigns/Codes.lean:50:0: automatically included section variable(s) unused in theorem `NMDSFourDesigns.Formal.checkLin_apply`:
+  [DecidableEq F]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq F] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: CodingTheoryLib/research/NMDSFourDesigns/Codes.lean:90:0: automatically included section variable(s) unused in theorem `NMDSFourDesigns.Formal.sum_eq_sum_subtype`:
+  [DecidableEq F]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq F] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: CodingTheoryLib/research/NMDSFourDesigns/Codes.lean:136:0: automatically included section variable(s) unused in theorem `NMDSFourDesigns.Formal.mem_weightShell`:
+  [Fintype F]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype F] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: CodingTheoryLib/research/NMDSFourDesigns/Codes.lean:141:0: automatically included section variable(s) unused in theorem `NMDSFourDesigns.Formal.mem_dependentSixSets`:
+  [DecidableEq F]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq F] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: CodingTheoryLib/research/NMDSFourDesigns/Codes.lean:175:0: automatically included section variable(s) unused in theorem `NMDSFourDesigns.Formal.semilinear_dual`:
+  [Fintype F]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype F] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: CodingTheoryLib/research/NMDSFourDesigns/Codes.lean:212:0: automatically included section variable(s) unused in theorem `NMDSFourDesigns.Formal.smul_eq_of_forall_mem`:
+  [Fintype ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: CodingTheoryLib/research/NMDSFourDesigns/Codes.lean:236:0: automatically included section variable(s) unused in theorem `NMDSFourDesigns.Formal.semilinearMap_inv`:
+  [Fintype F]
+  [DecidableEq F]
+  [Fintype ι]
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype F] [DecidableEq F] [Fintype ι] [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: CodingTheoryLib/research/NMDSFourDesigns/Codes.lean:243:0: automatically included section variable(s) unused in theorem `NMDSFourDesigns.Formal.semilinearMap_inv'`:
+  [Fintype F]
+  [DecidableEq F]
+  [Fintype ι]
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype F] [DecidableEq F] [Fintype ι] [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: CodingTheoryLib/research/NMDSFourDesigns/Codes.lean:260:0: automatically included section variable(s) unused in theorem `NMDSFourDesigns.Formal.semilinear_dual₂`:
+  [Fintype F]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype F] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [8210/8241] Replayed CodingTheoryLib.research.NMDSFourDesigns.Sigma
+warning: CodingTheoryLib/research/NMDSFourDesigns/Sigma.lean:50:65: unused variable `he`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [8211/8241] Replayed CodingTheoryLib.research.NMDSFourDesigns.Cyclic
+warning: CodingTheoryLib/research/NMDSFourDesigns/Cyclic.lean:228:89: unused variable `he`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: CodingTheoryLib/research/NMDSFourDesigns/Cyclic.lean:500:90: unused variable `he`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: CodingTheoryLib/research/NMDSFourDesigns/Cyclic.lean:501:53: unused variable `hk`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [8213/8241] Replayed CodingTheoryLib.research.NMDSFourDesigns.FiveSetsTau4
+warning: CodingTheoryLib/research/NMDSFourDesigns/FiveSetsTau4.lean:249:93: unused variable `he`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [8214/8241] Replayed CodingTheoryLib.research.NMDSFourDesigns.Transport
+warning: CodingTheoryLib/research/NMDSFourDesigns/Transport.lean:64:57: This simp argument is unused:
+  sub_eq_add_neg
+
+Hint: Omit it from the simp argument list.
+  simp [transPerm, ← Equiv.optionCongr_symm,̵ ̵s̵u̵b̵_̵e̵q̵_̵a̵d̵d̵_̵n̵e̵g̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: CodingTheoryLib/research/NMDSFourDesigns/Transport.lean:603:34: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: CodingTheoryLib/research/NMDSFourDesigns/Transport.lean:603:34: 'omega' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: CodingTheoryLib/research/NMDSFourDesigns/Transport.lean:606:43: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: CodingTheoryLib/research/NMDSFourDesigns/Transport.lean:606:43: 'omega' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: CodingTheoryLib/research/NMDSFourDesigns/Transport.lean:711:45: This simp argument is unused:
+  ← mul_assoc
+
+Hint: Omit it from the simp argument list.
+  simp [scaleVec, ← mul_a̵s̵s̵o̵c̵,̵ ̵←̵ ̵m̵u̵l̵_̵pow]
+
+Note: Simp arguments with `←` have the additional effect of removing the other direction from the simp set, even if the simp argument itself is unused. If the hint above does not work, try replacing `←` with `-` to only get that effect and silence this warning.
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: CodingTheoryLib/research/NMDSFourDesigns/Transport.lean:711:58: This simp argument is unused:
+  ← mul_pow
+
+Hint: Omit it from the simp argument list.
+  simp [scaleVec, ← mul_assoc,̵ ̵←̵ ̵m̵u̵l̵_̵p̵o̵w̵]
+
+Note: Simp arguments with `←` have the additional effect of removing the other direction from the simp set, even if the simp argument itself is unused. If the hint above does not work, try replacing `←` with `-` to only get that effect and silence this warning.
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: CodingTheoryLib/research/NMDSFourDesigns/Transport.lean:712:46: This simp argument is unused:
+  ← mul_assoc
+
+Hint: Omit it from the simp argument list.
+  simp [scaleVec, ← mul_a̵s̵s̵o̵c̵,̵ ̵←̵ ̵m̵u̵l̵_̵pow]
+
+Note: Simp arguments with `←` have the additional effect of removing the other direction from the simp set, even if the simp argument itself is unused. If the hint above does not work, try replacing `←` with `-` to only get that effect and silence this warning.
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: CodingTheoryLib/research/NMDSFourDesigns/Transport.lean:712:59: This simp argument is unused:
+  ← mul_pow
+
+Hint: Omit it from the simp argument list.
+  simp [scaleVec, ← mul_assoc,̵ ̵←̵ ̵m̵u̵l̵_̵p̵o̵w̵]
+
+Note: Simp arguments with `←` have the additional effect of removing the other direction from the simp set, even if the simp argument itself is unused. If the hint above does not work, try replacing `←` with `-` to only get that effect and silence this warning.
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: CodingTheoryLib/research/NMDSFourDesigns/Transport.lean:757:45: `Equiv.Perm.apply_inv_self` has been deprecated: Use `Equiv.apply_symm_apply` instead
+
+Note: The updated constant has a different type:
+  ∀ {α : Sort u} {β : Sort v} (e : α ≃ β) (x : β), e (e.symm x) = x
+instead of
+  ∀ {α : Type u_4} (f : Equiv.Perm α) (x : α), f (f⁻¹ x) = x
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.apply_inv_self` to `Equiv.apply_symm_apply x`).
+warning: CodingTheoryLib/research/NMDSFourDesigns/Transport.lean:771:15: `Equiv.Perm.apply_inv_self` has been deprecated: Use `Equiv.apply_symm_apply` instead
+
+Note: The updated constant has a different type:
+  ∀ {α : Sort u} {β : Sort v} (e : α ≃ β) (x : β), e (e.symm x) = x
+instead of
+  ∀ {α : Type u_4} (f : Equiv.Perm α) (x : α), f (f⁻¹ x) = x
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.apply_inv_self` to `Equiv.apply_symm_apply x`).
+warning: CodingTheoryLib/research/NMDSFourDesigns/Transport.lean:772:19: `Equiv.Perm.apply_inv_self` has been deprecated: Use `Equiv.apply_symm_apply` instead
+
+Note: The updated constant has a different type:
+  ∀ {α : Sort u} {β : Sort v} (e : α ≃ β) (x : β), e (e.symm x) = x
+instead of
+  ∀ {α : Type u_4} (f : Equiv.Perm α) (x : α), f (f⁻¹ x) = x
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.apply_inv_self` to `Equiv.apply_symm_apply x`).
+warning: CodingTheoryLib/research/NMDSFourDesigns/Transport.lean:962:7: unused variable `π`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: CodingTheoryLib/research/NMDSFourDesigns/Transport.lean:963:8: unused variable `π`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: CodingTheoryLib/research/NMDSFourDesigns/Transport.lean:1010:5: unused variable `hj`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: CodingTheoryLib/research/NMDSFourDesigns/Transport.lean:1010:18: unused variable `hτ`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [8219/8241] Replayed CodingTheoryLib.research.NMDSFourDesigns.Pencil
+warning: CodingTheoryLib/research/NMDSFourDesigns/Pencil.lean:54:26: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: CodingTheoryLib/research/NMDSFourDesigns/Pencil.lean:58:26: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [8222/8241] Replayed CodingTheoryLib.research.NMDSFourDesigns.FiveSetsCover
+warning: CodingTheoryLib/research/NMDSFourDesigns/FiveSetsCover.lean:110:5: unused variable `hq`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [8227/8241] Replayed CodingTheoryLib.research.NMDSFourDesigns.MainCore
+warning: CodingTheoryLib/research/NMDSFourDesigns/MainCore.lean:18:0: automatically included section variable(s) unused in theorem `NMDSFourDesigns.Formal.supp_formEval`:
+  [CharP F 2]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharP F 2] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: CodingTheoryLib/research/NMDSFourDesigns/MainCore.lean:26:0: automatically included section variable(s) unused in theorem `NMDSFourDesigns.Formal.card_option_ge`:
+  [Field F]
+  [DecidableEq F]
+  [CharP F 2]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Field F] [DecidableEq F] [CharP F 2] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [8229/8241] Replayed CodingTheoryLib.research.NMDSFourDesigns.NonIsoCore
+warning: CodingTheoryLib/research/NMDSFourDesigns/NonIsoCore.lean:42:0: automatically included section variable(s) unused in theorem `NMDSFourDesigns.Formal.card_sixSet`:
+  [Fintype F]
+  [CharP F 2]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype F] [CharP F 2] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: CodingTheoryLib/research/NMDSFourDesigns/NonIsoCore.lean:52:0: automatically included section variable(s) unused in theorem `NMDSFourDesigns.Formal.exists_not_mem_of_card_lt`:
+  [Field F]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Field F] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: CodingTheoryLib/research/NMDSFourDesigns/NonIsoCore.lean:292:0: automatically included section variable(s) unused in theorem `NMDSFourDesigns.Formal.smul_eq_image_image`:
+  [Field F]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Field F] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [8232/8241] Replayed CodingTheoryLib.research.NMDSFourDesigns.Stable
+warning: CodingTheoryLib/research/NMDSFourDesigns/Stable.lean:28:29: unused variable `hτ`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: CodingTheoryLib/research/NMDSFourDesigns/Stable.lean:37:34: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: CodingTheoryLib/research/NMDSFourDesigns/Stable.lean:37:34: 'omega' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [8236/8241] Replayed CodingTheoryLib.research.NMDSFourDesigns.Twists
+warning: CodingTheoryLib/research/NMDSFourDesigns/Twists.lean:237:5: unused variable `hq`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: CodingTheoryLib/research/NMDSFourDesigns/Twists.lean:237:66: unused variable `hdvd`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: CodingTheoryLib/research/NMDSFourDesigns/Twists.lean:339:25: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  simp [V, column,̵ ̵P̵i̵.̵s̵i̵n̵g̵l̵e̵_̵a̵p̵p̵l̵y̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: CodingTheoryLib/research/NMDSFourDesigns/Twists.lean:422:32: This simp argument is unused:
+  coeff_C_mul_X_pow
+
+Hint: Omit it from the simp argument list.
+  simp only [hp, coeff_add, c̵o̵e̵f̵f̵_̵C̵_̵m̵u̵l̵_̵X̵_̵p̵o̵w̵,̵ ̵coeff_C_mul_X, coeff_C, coeff_C_mul, coeff_X] at h0 h1 h2 h3
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: CodingTheoryLib/research/NMDSFourDesigns/Twists.lean:422:51: This simp argument is unused:
+  coeff_C_mul_X
+
+Hint: Omit it from the simp argument list.
+  simp only [hp, coeff_add, coeff_C_mul_X_pow, coeff_C_̵m̵u̵l̵_̵X̵, coeff_C,̵ ̵c̵o̵e̵f̵f̵_C̵_̵mul, coeff_X] at h0 h1 h2 h3
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: CodingTheoryLib/research/NMDSFourDesigns/Twists.lean:426:32: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  simp [hv, P̵i̵.̵s̵i̵n̵g̵l̵e̵_̵a̵p̵p̵l̵y̵,̵ ̵h0, h1, h3, hnone]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: CodingTheoryLib/research/NMDSFourDesigns/Twists.lean:543:14: This simp argument is unused:
+  this 0 (by omega)
+
+Hint: Omit it from the simp argument list.
+  simp [this 0̵ ̵(̵b̵y̵ ̵o̵m̵e̵g̵a̵)̵,̵ ̵t̵h̵i̵s̵ ̵1 (by omega), this 2 (by omega), this 3 (by omega), this 4 (by omega),
+            this 5 (by omega), (this 1 (by omega)).symm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: CodingTheoryLib/research/NMDSFourDesigns/Twists.lean:543:33: This simp argument is unused:
+  this 1 (by omega)
+
+Hint: Omit it from the simp argument list.
+  simp [this 0 (by omega), this 1̵ ̵(̵b̵y̵ ̵o̵m̵e̵g̵a̵)̵,̵ ̵t̵h̵i̵s̵ ̵2 (by omega), this 3 (by omega), this 4 (by omega),
+            this 5 (by omega), (this 1 (by omega)).symm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: CodingTheoryLib/research/NMDSFourDesigns/Twists.lean:544:29: This simp argument is unused:
+  (this 1 (by omega)).symm
+
+Hint: Omit it from the simp argument list.
+  simp [this 0 (by omega), this 1 (by omega), this 2 (by omega), this 3 (by omega),
+  ̲  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲this 4 (by omega), this 5 (by o̵m̵e̵g̵a̵)̵,̵ ̵(̵t̵h̵i̵s̵ ̵1̵ ̵(̵b̵y̵ ̵o̵m̵e̵g̵a̵)̵)̵.̵s̵y̵m̵m̵]̵o̲m̲e̲g̲a̲)̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [8237/8241] Replayed CodingTheoryLib.research.NMDSFourDesigns.Twisted
+warning: CodingTheoryLib/research/NMDSFourDesigns/Twisted.lean:123:46: This simp argument is unused:
+  Matrix.head_cons
+
+Hint: Omit it from the simp argument list.
+  simp only [monoMd, Matrix.cons_val_one, M̵a̵t̵r̵i̵x̵.̵h̵e̵a̵d̵_̵c̵o̵ns̵,̵ ̵n̵e_eq, not_true_eq_false, if_false,
+          Matrix.cons_val_zero, one_pow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: CodingTheoryLib/research/NMDSFourDesigns/Twisted.lean:128:50: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: CodingTheoryLib/research/NMDSFourDesigns/Twisted.lean:128:50: 'omega' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: CodingTheoryLib/research/NMDSFourDesigns/Twisted.lean:232:40: This simp argument is unused:
+  Matrix.head_cons
+
+Hint: Omit it from the simp argument list.
+  simp only [Matrix.cons_val_one, M̵a̵t̵r̵i̵x̵.̵h̵e̵a̵d̵_̵c̵o̵n̵s̵,̵ ̵ne_eq, not_true_eq_false, if_false, Matrix.cons_val_zero,
+  ̲  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲one_pow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: CodingTheoryLib/research/NMDSFourDesigns/Twisted.lean:249:40: This simp argument is unused:
+  Matrix.head_cons
+
+Hint: Omit it from the simp argument list.
+  simp only [Matrix.cons_val_one, M̵a̵t̵r̵i̵x̵.̵h̵e̵a̵d̵_̵c̵o̵n̵s̵,̵ ̵ne_eq, one_ne_zero, not_false_eq_true, if_true, one_pow,
+  ̲  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲Matrix.cons_val_zero, div_one, one_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Build completed successfully (8241 jobs).
+Exporting #[NMDSFourDesigns.lem_2_5_arith, NMDSFourDesigns.lem_2_5_field, NMDSFourDesigns.lem_2_8_1, NMDSFourDesigns.lem_2_8_2, NMDSFourDesigns.lem_2_8_2_stable, NMDSFourDesigns.lem_3_1, NMDSFourDesigns.cor_3_2, NMDSFourDesigns.lem_3_3_1, NMDSFourDesigns.lem_3_3_2, NMDSFourDesigns.prop_3_4_1, NMDSFourDesigns.prop_3_4, NMDSFourDesigns.prop_3_4_4_blocks, NMDSFourDesigns.eq_3_1, NMDSFourDesigns.eq_3_1_members, NMDSFourDesigns.prop_3_5, NMDSFourDesigns.prop_3_5_N5, NMDSFourDesigns.thm_1_1_1, NMDSFourDesigns.thm_1_1_2, NMDSFourDesigns.thm_3_7, NMDSFourDesigns.thm_1_2_of_overgroup, NMDSFourDesigns.cor_4_4_of_overgroup, NMDSFourDesigns.prop_4_1_1, NMDSFourDesigns.prop_4_1_2, NMDSFourDesigns.prop_4_1_tau4, NMDSFourDesigns.prop_4_1_3, NMDSFourDesigns.prop_4_3, NMDSFourDesigns.thm_1_1_3, NMDSFourDesigns.lem_4_2_of_overgroup, NMDSFourDesigns.thm_4_5_1, NMDSFourDesigns.thm_4_5_2, NMDSFourDesigns.cor_3_8_1, NMDSFourDesigns.cor_3_8_2, NMDSFourDesigns.prop_4_3_1, NMDSFourDesigns.prop_4_3_2, NMDSFourDesigns.prop_3_9_1, NMDSFourDesigns.prop_3_9_2, NMDSFourDesigns.eq_1, NMDSFourDesigns.prop_6_1, NMDSFourDesigns.lem_5_1, NMDSFourDesigns.lem_5_2, NMDSFourDesigns.lem_5_3, NMDSFourDesigns.lem_5_5_1, NMDSFourDesigns.lem_5_5_2, NMDSFourDesigns.lem_5_5_3, NMDSFourDesigns.lem_5_6, NMDSFourDesigns.lem_5_7_1, NMDSFourDesigns.lem_5_7_2, NMDSFourDesigns.lem_5_8_1, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce] from ComparatorChallenges.NMDSFourDesignsSolution
+Running Lean default kernel on solution.
+Lean default kernel accepts the solution
+Your solution is okay!
+### comparator: cited axioms
+warning: manifest out of date: git revision of dependency 'mathlib' changed; use `lake update mathlib` to update it
+Building ComparatorChallenges.NMDSFourDesignsChallenge
+warning: manifest out of date: git revision of dependency 'mathlib' changed; use `lake update mathlib` to update it
+⚠ [8206/8206] Replayed ComparatorChallenges.NMDSFourDesignsChallenge
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:32:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:40:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:48:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:56:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:74:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:86:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:92:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:99:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:107:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:114:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:128:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:137:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:155:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:166:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:176:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:186:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:212:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:232:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:249:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:257:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:264:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:274:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:286:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:296:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:302:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:309:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:321:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:329:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:343:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:351:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:366:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:380:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:388:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:401:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:409:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:421:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:431:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:439:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:454:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:463:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:471:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:482:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:494:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:514:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:539:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:551:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:566:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:576:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:585:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:591:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:600:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:609:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:619:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:632:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:641:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:648:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:657:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:669:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:678:8: declaration uses `sorry`
+Build completed successfully (8206 jobs).
+Exporting #[NMDSFourDesigns.prop_4_1, NMDSFourDesigns.prop_4_1_tau4_schur, NMDSFourDesigns.prop_4_1_3_schur, NMDSFourDesigns.lem_4_2, NMDSFourDesigns.thm_1_2, NMDSFourDesigns.cor_4_4, propext, Quot.sound, Classical.choice, NMDSFourDesigns.Cited.bialternant, NMDSFourDesigns.Cited.overgroupProperty, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce] from ComparatorChallenges.NMDSFourDesignsChallenge
+Building ComparatorChallenges.NMDSFourDesignsSolution
+warning: manifest out of date: git revision of dependency 'mathlib' changed; use `lake update mathlib` to update it
+⚠ [8203/8241] Replayed CodingTheoryLib.research.NMDSFourDesigns.Aut
+warning: CodingTheoryLib/research/NMDSFourDesigns/Aut.lean:163:60: unused variable `hkq`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [8204/8241] Replayed CodingTheoryLib.research.NMDSFourDesigns.Blocks
+warning: CodingTheoryLib/research/NMDSFourDesigns/Blocks.lean:34:78: unused variable `hτ`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [8206/8241] Replayed CodingTheoryLib.research.NMDSFourDesigns.BlocksSchur
+warning: CodingTheoryLib/research/NMDSFourDesigns/BlocksSchur.lean:23:5: unused variable `hq`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [8209/8241] Replayed CodingTheoryLib.research.NMDSFourDesigns.Codes
+warning: CodingTheoryLib/research/NMDSFourDesigns/Codes.lean:23:0: automatically included section variable(s) unused in theorem `NMDSFourDesigns.Formal.evalLin_apply`:
+  [Fintype F]
+  [DecidableEq F]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype F] [DecidableEq F] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: CodingTheoryLib/research/NMDSFourDesigns/Codes.lean:50:0: automatically included section variable(s) unused in theorem `NMDSFourDesigns.Formal.checkLin_apply`:
+  [DecidableEq F]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq F] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: CodingTheoryLib/research/NMDSFourDesigns/Codes.lean:90:0: automatically included section variable(s) unused in theorem `NMDSFourDesigns.Formal.sum_eq_sum_subtype`:
+  [DecidableEq F]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq F] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: CodingTheoryLib/research/NMDSFourDesigns/Codes.lean:136:0: automatically included section variable(s) unused in theorem `NMDSFourDesigns.Formal.mem_weightShell`:
+  [Fintype F]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype F] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: CodingTheoryLib/research/NMDSFourDesigns/Codes.lean:141:0: automatically included section variable(s) unused in theorem `NMDSFourDesigns.Formal.mem_dependentSixSets`:
+  [DecidableEq F]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq F] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: CodingTheoryLib/research/NMDSFourDesigns/Codes.lean:175:0: automatically included section variable(s) unused in theorem `NMDSFourDesigns.Formal.semilinear_dual`:
+  [Fintype F]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype F] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: CodingTheoryLib/research/NMDSFourDesigns/Codes.lean:212:0: automatically included section variable(s) unused in theorem `NMDSFourDesigns.Formal.smul_eq_of_forall_mem`:
+  [Fintype ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: CodingTheoryLib/research/NMDSFourDesigns/Codes.lean:236:0: automatically included section variable(s) unused in theorem `NMDSFourDesigns.Formal.semilinearMap_inv`:
+  [Fintype F]
+  [DecidableEq F]
+  [Fintype ι]
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype F] [DecidableEq F] [Fintype ι] [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: CodingTheoryLib/research/NMDSFourDesigns/Codes.lean:243:0: automatically included section variable(s) unused in theorem `NMDSFourDesigns.Formal.semilinearMap_inv'`:
+  [Fintype F]
+  [DecidableEq F]
+  [Fintype ι]
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype F] [DecidableEq F] [Fintype ι] [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: CodingTheoryLib/research/NMDSFourDesigns/Codes.lean:260:0: automatically included section variable(s) unused in theorem `NMDSFourDesigns.Formal.semilinear_dual₂`:
+  [Fintype F]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype F] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [8210/8241] Replayed CodingTheoryLib.research.NMDSFourDesigns.Sigma
+warning: CodingTheoryLib/research/NMDSFourDesigns/Sigma.lean:50:65: unused variable `he`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [8211/8241] Replayed CodingTheoryLib.research.NMDSFourDesigns.Cyclic
+warning: CodingTheoryLib/research/NMDSFourDesigns/Cyclic.lean:228:89: unused variable `he`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: CodingTheoryLib/research/NMDSFourDesigns/Cyclic.lean:500:90: unused variable `he`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: CodingTheoryLib/research/NMDSFourDesigns/Cyclic.lean:501:53: unused variable `hk`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [8213/8241] Replayed CodingTheoryLib.research.NMDSFourDesigns.FiveSetsTau4
+warning: CodingTheoryLib/research/NMDSFourDesigns/FiveSetsTau4.lean:249:93: unused variable `he`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [8214/8241] Replayed CodingTheoryLib.research.NMDSFourDesigns.Transport
+warning: CodingTheoryLib/research/NMDSFourDesigns/Transport.lean:64:57: This simp argument is unused:
+  sub_eq_add_neg
+
+Hint: Omit it from the simp argument list.
+  simp [transPerm, ← Equiv.optionCongr_symm,̵ ̵s̵u̵b̵_̵e̵q̵_̵a̵d̵d̵_̵n̵e̵g̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: CodingTheoryLib/research/NMDSFourDesigns/Transport.lean:603:34: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: CodingTheoryLib/research/NMDSFourDesigns/Transport.lean:603:34: 'omega' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: CodingTheoryLib/research/NMDSFourDesigns/Transport.lean:606:43: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: CodingTheoryLib/research/NMDSFourDesigns/Transport.lean:606:43: 'omega' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: CodingTheoryLib/research/NMDSFourDesigns/Transport.lean:711:45: This simp argument is unused:
+  ← mul_assoc
+
+Hint: Omit it from the simp argument list.
+  simp [scaleVec, ← mul_a̵s̵s̵o̵c̵,̵ ̵←̵ ̵m̵u̵l̵_̵pow]
+
+Note: Simp arguments with `←` have the additional effect of removing the other direction from the simp set, even if the simp argument itself is unused. If the hint above does not work, try replacing `←` with `-` to only get that effect and silence this warning.
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: CodingTheoryLib/research/NMDSFourDesigns/Transport.lean:711:58: This simp argument is unused:
+  ← mul_pow
+
+Hint: Omit it from the simp argument list.
+  simp [scaleVec, ← mul_assoc,̵ ̵←̵ ̵m̵u̵l̵_̵p̵o̵w̵]
+
+Note: Simp arguments with `←` have the additional effect of removing the other direction from the simp set, even if the simp argument itself is unused. If the hint above does not work, try replacing `←` with `-` to only get that effect and silence this warning.
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: CodingTheoryLib/research/NMDSFourDesigns/Transport.lean:712:46: This simp argument is unused:
+  ← mul_assoc
+
+Hint: Omit it from the simp argument list.
+  simp [scaleVec, ← mul_a̵s̵s̵o̵c̵,̵ ̵←̵ ̵m̵u̵l̵_̵pow]
+
+Note: Simp arguments with `←` have the additional effect of removing the other direction from the simp set, even if the simp argument itself is unused. If the hint above does not work, try replacing `←` with `-` to only get that effect and silence this warning.
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: CodingTheoryLib/research/NMDSFourDesigns/Transport.lean:712:59: This simp argument is unused:
+  ← mul_pow
+
+Hint: Omit it from the simp argument list.
+  simp [scaleVec, ← mul_assoc,̵ ̵←̵ ̵m̵u̵l̵_̵p̵o̵w̵]
+
+Note: Simp arguments with `←` have the additional effect of removing the other direction from the simp set, even if the simp argument itself is unused. If the hint above does not work, try replacing `←` with `-` to only get that effect and silence this warning.
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: CodingTheoryLib/research/NMDSFourDesigns/Transport.lean:757:45: `Equiv.Perm.apply_inv_self` has been deprecated: Use `Equiv.apply_symm_apply` instead
+
+Note: The updated constant has a different type:
+  ∀ {α : Sort u} {β : Sort v} (e : α ≃ β) (x : β), e (e.symm x) = x
+instead of
+  ∀ {α : Type u_4} (f : Equiv.Perm α) (x : α), f (f⁻¹ x) = x
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.apply_inv_self` to `Equiv.apply_symm_apply x`).
+warning: CodingTheoryLib/research/NMDSFourDesigns/Transport.lean:771:15: `Equiv.Perm.apply_inv_self` has been deprecated: Use `Equiv.apply_symm_apply` instead
+
+Note: The updated constant has a different type:
+  ∀ {α : Sort u} {β : Sort v} (e : α ≃ β) (x : β), e (e.symm x) = x
+instead of
+  ∀ {α : Type u_4} (f : Equiv.Perm α) (x : α), f (f⁻¹ x) = x
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.apply_inv_self` to `Equiv.apply_symm_apply x`).
+warning: CodingTheoryLib/research/NMDSFourDesigns/Transport.lean:772:19: `Equiv.Perm.apply_inv_self` has been deprecated: Use `Equiv.apply_symm_apply` instead
+
+Note: The updated constant has a different type:
+  ∀ {α : Sort u} {β : Sort v} (e : α ≃ β) (x : β), e (e.symm x) = x
+instead of
+  ∀ {α : Type u_4} (f : Equiv.Perm α) (x : α), f (f⁻¹ x) = x
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.apply_inv_self` to `Equiv.apply_symm_apply x`).
+warning: CodingTheoryLib/research/NMDSFourDesigns/Transport.lean:962:7: unused variable `π`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: CodingTheoryLib/research/NMDSFourDesigns/Transport.lean:963:8: unused variable `π`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: CodingTheoryLib/research/NMDSFourDesigns/Transport.lean:1010:5: unused variable `hj`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: CodingTheoryLib/research/NMDSFourDesigns/Transport.lean:1010:18: unused variable `hτ`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [8219/8241] Replayed CodingTheoryLib.research.NMDSFourDesigns.Pencil
+warning: CodingTheoryLib/research/NMDSFourDesigns/Pencil.lean:54:26: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: CodingTheoryLib/research/NMDSFourDesigns/Pencil.lean:58:26: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [8222/8241] Replayed CodingTheoryLib.research.NMDSFourDesigns.FiveSetsCover
+warning: CodingTheoryLib/research/NMDSFourDesigns/FiveSetsCover.lean:110:5: unused variable `hq`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [8227/8241] Replayed CodingTheoryLib.research.NMDSFourDesigns.MainCore
+warning: CodingTheoryLib/research/NMDSFourDesigns/MainCore.lean:18:0: automatically included section variable(s) unused in theorem `NMDSFourDesigns.Formal.supp_formEval`:
+  [CharP F 2]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharP F 2] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: CodingTheoryLib/research/NMDSFourDesigns/MainCore.lean:26:0: automatically included section variable(s) unused in theorem `NMDSFourDesigns.Formal.card_option_ge`:
+  [Field F]
+  [DecidableEq F]
+  [CharP F 2]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Field F] [DecidableEq F] [CharP F 2] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [8229/8241] Replayed CodingTheoryLib.research.NMDSFourDesigns.NonIsoCore
+warning: CodingTheoryLib/research/NMDSFourDesigns/NonIsoCore.lean:42:0: automatically included section variable(s) unused in theorem `NMDSFourDesigns.Formal.card_sixSet`:
+  [Fintype F]
+  [CharP F 2]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype F] [CharP F 2] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: CodingTheoryLib/research/NMDSFourDesigns/NonIsoCore.lean:52:0: automatically included section variable(s) unused in theorem `NMDSFourDesigns.Formal.exists_not_mem_of_card_lt`:
+  [Field F]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Field F] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: CodingTheoryLib/research/NMDSFourDesigns/NonIsoCore.lean:292:0: automatically included section variable(s) unused in theorem `NMDSFourDesigns.Formal.smul_eq_image_image`:
+  [Field F]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Field F] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [8232/8241] Replayed CodingTheoryLib.research.NMDSFourDesigns.Stable
+warning: CodingTheoryLib/research/NMDSFourDesigns/Stable.lean:28:29: unused variable `hτ`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: CodingTheoryLib/research/NMDSFourDesigns/Stable.lean:37:34: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: CodingTheoryLib/research/NMDSFourDesigns/Stable.lean:37:34: 'omega' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [8236/8241] Replayed CodingTheoryLib.research.NMDSFourDesigns.Twists
+warning: CodingTheoryLib/research/NMDSFourDesigns/Twists.lean:237:5: unused variable `hq`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: CodingTheoryLib/research/NMDSFourDesigns/Twists.lean:237:66: unused variable `hdvd`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: CodingTheoryLib/research/NMDSFourDesigns/Twists.lean:339:25: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  simp [V, column,̵ ̵P̵i̵.̵s̵i̵n̵g̵l̵e̵_̵a̵p̵p̵l̵y̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: CodingTheoryLib/research/NMDSFourDesigns/Twists.lean:422:32: This simp argument is unused:
+  coeff_C_mul_X_pow
+
+Hint: Omit it from the simp argument list.
+  simp only [hp, coeff_add, c̵o̵e̵f̵f̵_̵C̵_̵m̵u̵l̵_̵X̵_̵p̵o̵w̵,̵ ̵coeff_C_mul_X, coeff_C, coeff_C_mul, coeff_X] at h0 h1 h2 h3
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: CodingTheoryLib/research/NMDSFourDesigns/Twists.lean:422:51: This simp argument is unused:
+  coeff_C_mul_X
+
+Hint: Omit it from the simp argument list.
+  simp only [hp, coeff_add, coeff_C_mul_X_pow, coeff_C_̵m̵u̵l̵_̵X̵, coeff_C,̵ ̵c̵o̵e̵f̵f̵_C̵_̵mul, coeff_X] at h0 h1 h2 h3
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: CodingTheoryLib/research/NMDSFourDesigns/Twists.lean:426:32: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  simp [hv, P̵i̵.̵s̵i̵n̵g̵l̵e̵_̵a̵p̵p̵l̵y̵,̵ ̵h0, h1, h3, hnone]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: CodingTheoryLib/research/NMDSFourDesigns/Twists.lean:543:14: This simp argument is unused:
+  this 0 (by omega)
+
+Hint: Omit it from the simp argument list.
+  simp [this 0̵ ̵(̵b̵y̵ ̵o̵m̵e̵g̵a̵)̵,̵ ̵t̵h̵i̵s̵ ̵1 (by omega), this 2 (by omega), this 3 (by omega), this 4 (by omega),
+            this 5 (by omega), (this 1 (by omega)).symm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: CodingTheoryLib/research/NMDSFourDesigns/Twists.lean:543:33: This simp argument is unused:
+  this 1 (by omega)
+
+Hint: Omit it from the simp argument list.
+  simp [this 0 (by omega), this 1̵ ̵(̵b̵y̵ ̵o̵m̵e̵g̵a̵)̵,̵ ̵t̵h̵i̵s̵ ̵2 (by omega), this 3 (by omega), this 4 (by omega),
+            this 5 (by omega), (this 1 (by omega)).symm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: CodingTheoryLib/research/NMDSFourDesigns/Twists.lean:544:29: This simp argument is unused:
+  (this 1 (by omega)).symm
+
+Hint: Omit it from the simp argument list.
+  simp [this 0 (by omega), this 1 (by omega), this 2 (by omega), this 3 (by omega),
+  ̲  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲this 4 (by omega), this 5 (by o̵m̵e̵g̵a̵)̵,̵ ̵(̵t̵h̵i̵s̵ ̵1̵ ̵(̵b̵y̵ ̵o̵m̵e̵g̵a̵)̵)̵.̵s̵y̵m̵m̵]̵o̲m̲e̲g̲a̲)̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [8237/8241] Replayed CodingTheoryLib.research.NMDSFourDesigns.Twisted
+warning: CodingTheoryLib/research/NMDSFourDesigns/Twisted.lean:123:46: This simp argument is unused:
+  Matrix.head_cons
+
+Hint: Omit it from the simp argument list.
+  simp only [monoMd, Matrix.cons_val_one, M̵a̵t̵r̵i̵x̵.̵h̵e̵a̵d̵_̵c̵o̵ns̵,̵ ̵n̵e_eq, not_true_eq_false, if_false,
+          Matrix.cons_val_zero, one_pow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: CodingTheoryLib/research/NMDSFourDesigns/Twisted.lean:128:50: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: CodingTheoryLib/research/NMDSFourDesigns/Twisted.lean:128:50: 'omega' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: CodingTheoryLib/research/NMDSFourDesigns/Twisted.lean:232:40: This simp argument is unused:
+  Matrix.head_cons
+
+Hint: Omit it from the simp argument list.
+  simp only [Matrix.cons_val_one, M̵a̵t̵r̵i̵x̵.̵h̵e̵a̵d̵_̵c̵o̵n̵s̵,̵ ̵ne_eq, not_true_eq_false, if_false, Matrix.cons_val_zero,
+  ̲  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲one_pow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: CodingTheoryLib/research/NMDSFourDesigns/Twisted.lean:249:40: This simp argument is unused:
+  Matrix.head_cons
+
+Hint: Omit it from the simp argument list.
+  simp only [Matrix.cons_val_one, M̵a̵t̵r̵i̵x̵.̵h̵e̵a̵d̵_̵c̵o̵n̵s̵,̵ ̵ne_eq, one_ne_zero, not_false_eq_true, if_true, one_pow,
+  ̲  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲Matrix.cons_val_zero, div_one, one_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Build completed successfully (8241 jobs).
+Exporting #[NMDSFourDesigns.prop_4_1, NMDSFourDesigns.prop_4_1_tau4_schur, NMDSFourDesigns.prop_4_1_3_schur, NMDSFourDesigns.lem_4_2, NMDSFourDesigns.thm_1_2, NMDSFourDesigns.cor_4_4, propext, Quot.sound, Classical.choice, NMDSFourDesigns.Cited.bialternant, NMDSFourDesigns.Cited.overgroupProperty, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce] from ComparatorChallenges.NMDSFourDesignsSolution
+Running Lean default kernel on solution.
+Lean default kernel accepts the solution
+Your solution is okay!
+### comparator: Section 5 axioms
+warning: manifest out of date: git revision of dependency 'mathlib' changed; use `lake update mathlib` to update it
+Building ComparatorChallenges.NMDSFourDesignsChallenge
+warning: manifest out of date: git revision of dependency 'mathlib' changed; use `lake update mathlib` to update it
+⚠ [8206/8206] Replayed ComparatorChallenges.NMDSFourDesignsChallenge
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:32:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:40:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:48:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:56:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:74:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:86:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:92:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:99:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:107:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:114:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:128:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:137:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:155:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:166:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:176:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:186:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:212:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:232:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:249:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:257:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:264:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:274:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:286:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:296:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:302:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:309:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:321:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:329:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:343:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:351:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:366:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:380:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:388:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:401:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:409:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:421:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:431:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:439:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:454:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:463:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:471:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:482:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:494:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:514:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:539:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:551:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:566:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:576:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:585:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:591:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:600:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:609:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:619:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:632:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:641:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:648:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:657:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:669:8: declaration uses `sorry`
+warning: ComparatorChallenges/NMDSFourDesignsChallenge.lean:678:8: declaration uses `sorry`
+Build completed successfully (8206 jobs).
+Exporting #[NMDSFourDesigns.prop_5_4, NMDSFourDesigns.lem_5_8_2, NMDSFourDesigns.thm_5_9, NMDSFourDesigns.thm_1_3_1, NMDSFourDesigns.thm_1_3_2, propext, Quot.sound, Classical.choice, NMDSFourDesigns.Cited.dtt21Theorem11, NMDSFourDesigns.Cited.gowQuinlan, NMDSFourDesigns.Cited.bartoliZhou, NMDSFourDesigns.Computed.trinomialCertificate, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce] from ComparatorChallenges.NMDSFourDesignsChallenge
+Building ComparatorChallenges.NMDSFourDesignsSolution
+warning: manifest out of date: git revision of dependency 'mathlib' changed; use `lake update mathlib` to update it
+⚠ [8203/8241] Replayed CodingTheoryLib.research.NMDSFourDesigns.Aut
+warning: CodingTheoryLib/research/NMDSFourDesigns/Aut.lean:163:60: unused variable `hkq`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [8204/8241] Replayed CodingTheoryLib.research.NMDSFourDesigns.Blocks
+warning: CodingTheoryLib/research/NMDSFourDesigns/Blocks.lean:34:78: unused variable `hτ`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [8206/8241] Replayed CodingTheoryLib.research.NMDSFourDesigns.BlocksSchur
+warning: CodingTheoryLib/research/NMDSFourDesigns/BlocksSchur.lean:23:5: unused variable `hq`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [8209/8241] Replayed CodingTheoryLib.research.NMDSFourDesigns.Codes
+warning: CodingTheoryLib/research/NMDSFourDesigns/Codes.lean:23:0: automatically included section variable(s) unused in theorem `NMDSFourDesigns.Formal.evalLin_apply`:
+  [Fintype F]
+  [DecidableEq F]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype F] [DecidableEq F] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: CodingTheoryLib/research/NMDSFourDesigns/Codes.lean:50:0: automatically included section variable(s) unused in theorem `NMDSFourDesigns.Formal.checkLin_apply`:
+  [DecidableEq F]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq F] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: CodingTheoryLib/research/NMDSFourDesigns/Codes.lean:90:0: automatically included section variable(s) unused in theorem `NMDSFourDesigns.Formal.sum_eq_sum_subtype`:
+  [DecidableEq F]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq F] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: CodingTheoryLib/research/NMDSFourDesigns/Codes.lean:136:0: automatically included section variable(s) unused in theorem `NMDSFourDesigns.Formal.mem_weightShell`:
+  [Fintype F]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype F] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: CodingTheoryLib/research/NMDSFourDesigns/Codes.lean:141:0: automatically included section variable(s) unused in theorem `NMDSFourDesigns.Formal.mem_dependentSixSets`:
+  [DecidableEq F]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq F] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: CodingTheoryLib/research/NMDSFourDesigns/Codes.lean:175:0: automatically included section variable(s) unused in theorem `NMDSFourDesigns.Formal.semilinear_dual`:
+  [Fintype F]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype F] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: CodingTheoryLib/research/NMDSFourDesigns/Codes.lean:212:0: automatically included section variable(s) unused in theorem `NMDSFourDesigns.Formal.smul_eq_of_forall_mem`:
+  [Fintype ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: CodingTheoryLib/research/NMDSFourDesigns/Codes.lean:236:0: automatically included section variable(s) unused in theorem `NMDSFourDesigns.Formal.semilinearMap_inv`:
+  [Fintype F]
+  [DecidableEq F]
+  [Fintype ι]
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype F] [DecidableEq F] [Fintype ι] [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: CodingTheoryLib/research/NMDSFourDesigns/Codes.lean:243:0: automatically included section variable(s) unused in theorem `NMDSFourDesigns.Formal.semilinearMap_inv'`:
+  [Fintype F]
+  [DecidableEq F]
+  [Fintype ι]
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype F] [DecidableEq F] [Fintype ι] [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: CodingTheoryLib/research/NMDSFourDesigns/Codes.lean:260:0: automatically included section variable(s) unused in theorem `NMDSFourDesigns.Formal.semilinear_dual₂`:
+  [Fintype F]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype F] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [8210/8241] Replayed CodingTheoryLib.research.NMDSFourDesigns.Sigma
+warning: CodingTheoryLib/research/NMDSFourDesigns/Sigma.lean:50:65: unused variable `he`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [8211/8241] Replayed CodingTheoryLib.research.NMDSFourDesigns.Cyclic
+warning: CodingTheoryLib/research/NMDSFourDesigns/Cyclic.lean:228:89: unused variable `he`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: CodingTheoryLib/research/NMDSFourDesigns/Cyclic.lean:500:90: unused variable `he`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: CodingTheoryLib/research/NMDSFourDesigns/Cyclic.lean:501:53: unused variable `hk`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [8213/8241] Replayed CodingTheoryLib.research.NMDSFourDesigns.FiveSetsTau4
+warning: CodingTheoryLib/research/NMDSFourDesigns/FiveSetsTau4.lean:249:93: unused variable `he`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [8214/8241] Replayed CodingTheoryLib.research.NMDSFourDesigns.Transport
+warning: CodingTheoryLib/research/NMDSFourDesigns/Transport.lean:64:57: This simp argument is unused:
+  sub_eq_add_neg
+
+Hint: Omit it from the simp argument list.
+  simp [transPerm, ← Equiv.optionCongr_symm,̵ ̵s̵u̵b̵_̵e̵q̵_̵a̵d̵d̵_̵n̵e̵g̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: CodingTheoryLib/research/NMDSFourDesigns/Transport.lean:603:34: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: CodingTheoryLib/research/NMDSFourDesigns/Transport.lean:603:34: 'omega' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: CodingTheoryLib/research/NMDSFourDesigns/Transport.lean:606:43: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: CodingTheoryLib/research/NMDSFourDesigns/Transport.lean:606:43: 'omega' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: CodingTheoryLib/research/NMDSFourDesigns/Transport.lean:711:45: This simp argument is unused:
+  ← mul_assoc
+
+Hint: Omit it from the simp argument list.
+  simp [scaleVec, ← mul_a̵s̵s̵o̵c̵,̵ ̵←̵ ̵m̵u̵l̵_̵pow]
+
+Note: Simp arguments with `←` have the additional effect of removing the other direction from the simp set, even if the simp argument itself is unused. If the hint above does not work, try replacing `←` with `-` to only get that effect and silence this warning.
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: CodingTheoryLib/research/NMDSFourDesigns/Transport.lean:711:58: This simp argument is unused:
+  ← mul_pow
+
+Hint: Omit it from the simp argument list.
+  simp [scaleVec, ← mul_assoc,̵ ̵←̵ ̵m̵u̵l̵_̵p̵o̵w̵]
+
+Note: Simp arguments with `←` have the additional effect of removing the other direction from the simp set, even if the simp argument itself is unused. If the hint above does not work, try replacing `←` with `-` to only get that effect and silence this warning.
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: CodingTheoryLib/research/NMDSFourDesigns/Transport.lean:712:46: This simp argument is unused:
+  ← mul_assoc
+
+Hint: Omit it from the simp argument list.
+  simp [scaleVec, ← mul_a̵s̵s̵o̵c̵,̵ ̵←̵ ̵m̵u̵l̵_̵pow]
+
+Note: Simp arguments with `←` have the additional effect of removing the other direction from the simp set, even if the simp argument itself is unused. If the hint above does not work, try replacing `←` with `-` to only get that effect and silence this warning.
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: CodingTheoryLib/research/NMDSFourDesigns/Transport.lean:712:59: This simp argument is unused:
+  ← mul_pow
+
+Hint: Omit it from the simp argument list.
+  simp [scaleVec, ← mul_assoc,̵ ̵←̵ ̵m̵u̵l̵_̵p̵o̵w̵]
+
+Note: Simp arguments with `←` have the additional effect of removing the other direction from the simp set, even if the simp argument itself is unused. If the hint above does not work, try replacing `←` with `-` to only get that effect and silence this warning.
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: CodingTheoryLib/research/NMDSFourDesigns/Transport.lean:757:45: `Equiv.Perm.apply_inv_self` has been deprecated: Use `Equiv.apply_symm_apply` instead
+
+Note: The updated constant has a different type:
+  ∀ {α : Sort u} {β : Sort v} (e : α ≃ β) (x : β), e (e.symm x) = x
+instead of
+  ∀ {α : Type u_4} (f : Equiv.Perm α) (x : α), f (f⁻¹ x) = x
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.apply_inv_self` to `Equiv.apply_symm_apply x`).
+warning: CodingTheoryLib/research/NMDSFourDesigns/Transport.lean:771:15: `Equiv.Perm.apply_inv_self` has been deprecated: Use `Equiv.apply_symm_apply` instead
+
+Note: The updated constant has a different type:
+  ∀ {α : Sort u} {β : Sort v} (e : α ≃ β) (x : β), e (e.symm x) = x
+instead of
+  ∀ {α : Type u_4} (f : Equiv.Perm α) (x : α), f (f⁻¹ x) = x
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.apply_inv_self` to `Equiv.apply_symm_apply x`).
+warning: CodingTheoryLib/research/NMDSFourDesigns/Transport.lean:772:19: `Equiv.Perm.apply_inv_self` has been deprecated: Use `Equiv.apply_symm_apply` instead
+
+Note: The updated constant has a different type:
+  ∀ {α : Sort u} {β : Sort v} (e : α ≃ β) (x : β), e (e.symm x) = x
+instead of
+  ∀ {α : Type u_4} (f : Equiv.Perm α) (x : α), f (f⁻¹ x) = x
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.apply_inv_self` to `Equiv.apply_symm_apply x`).
+warning: CodingTheoryLib/research/NMDSFourDesigns/Transport.lean:962:7: unused variable `π`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: CodingTheoryLib/research/NMDSFourDesigns/Transport.lean:963:8: unused variable `π`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: CodingTheoryLib/research/NMDSFourDesigns/Transport.lean:1010:5: unused variable `hj`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: CodingTheoryLib/research/NMDSFourDesigns/Transport.lean:1010:18: unused variable `hτ`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [8219/8241] Replayed CodingTheoryLib.research.NMDSFourDesigns.Pencil
+warning: CodingTheoryLib/research/NMDSFourDesigns/Pencil.lean:54:26: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: CodingTheoryLib/research/NMDSFourDesigns/Pencil.lean:58:26: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [8222/8241] Replayed CodingTheoryLib.research.NMDSFourDesigns.FiveSetsCover
+warning: CodingTheoryLib/research/NMDSFourDesigns/FiveSetsCover.lean:110:5: unused variable `hq`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [8227/8241] Replayed CodingTheoryLib.research.NMDSFourDesigns.MainCore
+warning: CodingTheoryLib/research/NMDSFourDesigns/MainCore.lean:18:0: automatically included section variable(s) unused in theorem `NMDSFourDesigns.Formal.supp_formEval`:
+  [CharP F 2]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharP F 2] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: CodingTheoryLib/research/NMDSFourDesigns/MainCore.lean:26:0: automatically included section variable(s) unused in theorem `NMDSFourDesigns.Formal.card_option_ge`:
+  [Field F]
+  [DecidableEq F]
+  [CharP F 2]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Field F] [DecidableEq F] [CharP F 2] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [8229/8241] Replayed CodingTheoryLib.research.NMDSFourDesigns.NonIsoCore
+warning: CodingTheoryLib/research/NMDSFourDesigns/NonIsoCore.lean:42:0: automatically included section variable(s) unused in theorem `NMDSFourDesigns.Formal.card_sixSet`:
+  [Fintype F]
+  [CharP F 2]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype F] [CharP F 2] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: CodingTheoryLib/research/NMDSFourDesigns/NonIsoCore.lean:52:0: automatically included section variable(s) unused in theorem `NMDSFourDesigns.Formal.exists_not_mem_of_card_lt`:
+  [Field F]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Field F] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: CodingTheoryLib/research/NMDSFourDesigns/NonIsoCore.lean:292:0: automatically included section variable(s) unused in theorem `NMDSFourDesigns.Formal.smul_eq_image_image`:
+  [Field F]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Field F] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [8232/8241] Replayed CodingTheoryLib.research.NMDSFourDesigns.Stable
+warning: CodingTheoryLib/research/NMDSFourDesigns/Stable.lean:28:29: unused variable `hτ`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: CodingTheoryLib/research/NMDSFourDesigns/Stable.lean:37:34: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: CodingTheoryLib/research/NMDSFourDesigns/Stable.lean:37:34: 'omega' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [8236/8241] Replayed CodingTheoryLib.research.NMDSFourDesigns.Twists
+warning: CodingTheoryLib/research/NMDSFourDesigns/Twists.lean:237:5: unused variable `hq`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: CodingTheoryLib/research/NMDSFourDesigns/Twists.lean:237:66: unused variable `hdvd`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: CodingTheoryLib/research/NMDSFourDesigns/Twists.lean:339:25: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  simp [V, column,̵ ̵P̵i̵.̵s̵i̵n̵g̵l̵e̵_̵a̵p̵p̵l̵y̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: CodingTheoryLib/research/NMDSFourDesigns/Twists.lean:422:32: This simp argument is unused:
+  coeff_C_mul_X_pow
+
+Hint: Omit it from the simp argument list.
+  simp only [hp, coeff_add, c̵o̵e̵f̵f̵_̵C̵_̵m̵u̵l̵_̵X̵_̵p̵o̵w̵,̵ ̵coeff_C_mul_X, coeff_C, coeff_C_mul, coeff_X] at h0 h1 h2 h3
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: CodingTheoryLib/research/NMDSFourDesigns/Twists.lean:422:51: This simp argument is unused:
+  coeff_C_mul_X
+
+Hint: Omit it from the simp argument list.
+  simp only [hp, coeff_add, coeff_C_mul_X_pow, coeff_C_̵m̵u̵l̵_̵X̵, coeff_C,̵ ̵c̵o̵e̵f̵f̵_C̵_̵mul, coeff_X] at h0 h1 h2 h3
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: CodingTheoryLib/research/NMDSFourDesigns/Twists.lean:426:32: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  simp [hv, P̵i̵.̵s̵i̵n̵g̵l̵e̵_̵a̵p̵p̵l̵y̵,̵ ̵h0, h1, h3, hnone]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: CodingTheoryLib/research/NMDSFourDesigns/Twists.lean:543:14: This simp argument is unused:
+  this 0 (by omega)
+
+Hint: Omit it from the simp argument list.
+  simp [this 0̵ ̵(̵b̵y̵ ̵o̵m̵e̵g̵a̵)̵,̵ ̵t̵h̵i̵s̵ ̵1 (by omega), this 2 (by omega), this 3 (by omega), this 4 (by omega),
+            this 5 (by omega), (this 1 (by omega)).symm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: CodingTheoryLib/research/NMDSFourDesigns/Twists.lean:543:33: This simp argument is unused:
+  this 1 (by omega)
+
+Hint: Omit it from the simp argument list.
+  simp [this 0 (by omega), this 1̵ ̵(̵b̵y̵ ̵o̵m̵e̵g̵a̵)̵,̵ ̵t̵h̵i̵s̵ ̵2 (by omega), this 3 (by omega), this 4 (by omega),
+            this 5 (by omega), (this 1 (by omega)).symm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: CodingTheoryLib/research/NMDSFourDesigns/Twists.lean:544:29: This simp argument is unused:
+  (this 1 (by omega)).symm
+
+Hint: Omit it from the simp argument list.
+  simp [this 0 (by omega), this 1 (by omega), this 2 (by omega), this 3 (by omega),
+  ̲  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲this 4 (by omega), this 5 (by o̵m̵e̵g̵a̵)̵,̵ ̵(̵t̵h̵i̵s̵ ̵1̵ ̵(̵b̵y̵ ̵o̵m̵e̵g̵a̵)̵)̵.̵s̵y̵m̵m̵]̵o̲m̲e̲g̲a̲)̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [8237/8241] Replayed CodingTheoryLib.research.NMDSFourDesigns.Twisted
+warning: CodingTheoryLib/research/NMDSFourDesigns/Twisted.lean:123:46: This simp argument is unused:
+  Matrix.head_cons
+
+Hint: Omit it from the simp argument list.
+  simp only [monoMd, Matrix.cons_val_one, M̵a̵t̵r̵i̵x̵.̵h̵e̵a̵d̵_̵c̵o̵ns̵,̵ ̵n̵e_eq, not_true_eq_false, if_false,
+          Matrix.cons_val_zero, one_pow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: CodingTheoryLib/research/NMDSFourDesigns/Twisted.lean:128:50: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: CodingTheoryLib/research/NMDSFourDesigns/Twisted.lean:128:50: 'omega' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: CodingTheoryLib/research/NMDSFourDesigns/Twisted.lean:232:40: This simp argument is unused:
+  Matrix.head_cons
+
+Hint: Omit it from the simp argument list.
+  simp only [Matrix.cons_val_one, M̵a̵t̵r̵i̵x̵.̵h̵e̵a̵d̵_̵c̵o̵n̵s̵,̵ ̵ne_eq, not_true_eq_false, if_false, Matrix.cons_val_zero,
+  ̲  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲one_pow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: CodingTheoryLib/research/NMDSFourDesigns/Twisted.lean:249:40: This simp argument is unused:
+  Matrix.head_cons
+
+Hint: Omit it from the simp argument list.
+  simp only [Matrix.cons_val_one, M̵a̵t̵r̵i̵x̵.̵h̵e̵a̵d̵_̵c̵o̵n̵s̵,̵ ̵ne_eq, one_ne_zero, not_false_eq_true, if_true, one_pow,
+  ̲  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲Matrix.cons_val_zero, div_one, one_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Build completed successfully (8241 jobs).
+Exporting #[NMDSFourDesigns.prop_5_4, NMDSFourDesigns.lem_5_8_2, NMDSFourDesigns.thm_5_9, NMDSFourDesigns.thm_1_3_1, NMDSFourDesigns.thm_1_3_2, propext, Quot.sound, Classical.choice, NMDSFourDesigns.Cited.dtt21Theorem11, NMDSFourDesigns.Cited.gowQuinlan, NMDSFourDesigns.Cited.bartoliZhou, NMDSFourDesigns.Computed.trinomialCertificate, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce] from ComparatorChallenges.NMDSFourDesignsSolution
+Running Lean default kernel on solution.
+Lean default kernel accepts the solution
+Your solution is okay!
+### sources after
+CodingTheoryLib/core/theory/DesignEnergyDefs.lean: 성공
+CodingTheoryLib/research/NMDSFourDesigns/Aut.lean: 성공
+CodingTheoryLib/research/NMDSFourDesigns/Blocks.lean: 성공
+CodingTheoryLib/research/NMDSFourDesigns/BlocksSchur.lean: 성공
+CodingTheoryLib/research/NMDSFourDesigns/Cited.lean: 성공
+CodingTheoryLib/research/NMDSFourDesigns/CitedUnique.lean: 성공
+CodingTheoryLib/research/NMDSFourDesigns/Closed.lean: 성공
+CodingTheoryLib/research/NMDSFourDesigns/Codes.lean: 성공
+CodingTheoryLib/research/NMDSFourDesigns/Computed.lean: 성공
+CodingTheoryLib/research/NMDSFourDesigns/Cyclic.lean: 성공
+CodingTheoryLib/research/NMDSFourDesigns/Defs.lean: 성공
+CodingTheoryLib/research/NMDSFourDesigns/DefsUnique.lean: 성공
+CodingTheoryLib/research/NMDSFourDesigns/Differ.lean: 성공
+CodingTheoryLib/research/NMDSFourDesigns/Disjoint.lean: 성공
+CodingTheoryLib/research/NMDSFourDesigns/FiveSets.lean: 성공
+CodingTheoryLib/research/NMDSFourDesigns/FiveSetsCover.lean: 성공
+CodingTheoryLib/research/NMDSFourDesigns/FiveSetsSigma.lean: 성공
+CodingTheoryLib/research/NMDSFourDesigns/FiveSetsTau4.lean: 성공
+CodingTheoryLib/research/NMDSFourDesigns/Forms.lean: 성공
+CodingTheoryLib/research/NMDSFourDesigns/GenPoly.lean: 성공
+CodingTheoryLib/research/NMDSFourDesigns/Induced.lean: 성공
+CodingTheoryLib/research/NMDSFourDesigns/Invariance.lean: 성공
+CodingTheoryLib/research/NMDSFourDesigns/Main.lean: 성공
+CodingTheoryLib/research/NMDSFourDesigns/MainCore.lean: 성공
+CodingTheoryLib/research/NMDSFourDesigns/NonIso.lean: 성공
+CodingTheoryLib/research/NMDSFourDesigns/NonIsoCore.lean: 성공
+CodingTheoryLib/research/NMDSFourDesigns/Pencil.lean: 성공
+CodingTheoryLib/research/NMDSFourDesigns/Schur.lean: 성공
+CodingTheoryLib/research/NMDSFourDesigns/Sextic.lean: 성공
+CodingTheoryLib/research/NMDSFourDesigns/Shells.lean: 성공
+CodingTheoryLib/research/NMDSFourDesigns/Sigma.lean: 성공
+CodingTheoryLib/research/NMDSFourDesigns/Stable.lean: 성공
+CodingTheoryLib/research/NMDSFourDesigns/TangDing.lean: 성공
+CodingTheoryLib/research/NMDSFourDesigns/Transport.lean: 성공
+CodingTheoryLib/research/NMDSFourDesigns/Twisted.lean: 성공
+CodingTheoryLib/research/NMDSFourDesigns/Twists.lean: 성공
+CodingTheoryLib/research/NMDSFourDesigns/TwistsMain.lean: 성공
+CodingTheoryLib/research/NMDSFourDesigns/WeightDistribution.lean: 성공
+CodingTheoryLib/research/NMDSFourDesigns/Weights.lean: 성공
+CodingTheoryLib/research/NMDSFourDesigns/ZeroSets.lean: 성공
+CodingTheoryLib/research/NMDSFourDesigns/Zeros.lean: 성공
+ComparatorChallenges/NMDSFourDesignsAudit.lean: 성공
+ComparatorChallenges/NMDSFourDesignsChallenge.lean: 성공
+ComparatorChallenges/NMDSFourDesignsSolution.lean: 성공
+ComparatorChallenges/NMDSFourDesigns.json: 성공
+ComparatorChallenges/NMDSFourDesignsCited.json: 성공
+ComparatorChallenges/NMDSFourDesignsSection5.json: 성공
+### completed
+2026-11-28T06:22:32Z
