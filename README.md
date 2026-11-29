@@ -14,6 +14,32 @@ For `q = 2^h` with `h >= 5` odd, the paper shows that the cyclic code of length 
 | `verification/` | Comparator receipts of run `20261128-section5b`, dependency DAG of the formal proofs | Section 7.2, Figure 4 |
 | `twists/` | certificate for `h <= 100` and the programs that produce and check it | Theorem 1.3, Section 5.3 |
 | `examples/` | programs and data for the tables, figures and examples | Equation (1), Section 6 |
+| `figures/` | Figures 1-4 of the paper, as shown below | |
+
+## Figures
+
+**Figure 1.** The projective line `PG(1,q)` and the group `PΓL(2,q)` for `q = 2, 3, 4` (Section 2.4). Program:
+`examples/scripts/fig_small_q.py`.
+
+![Figure 1: the projective line PG(1,q) and the group PΓL(2,q) for q = 2, 3, 4](figures/figure1.png)
+
+**Figure 2.** The twelve blocks through a 4-set `T` of the Tang-Ding design `D_4` and of the new design `D_8`, for
+`q = 32` (Section 6.3). Program: `examples/scripts/fig_incidence.py`.
+
+![Figure 2: incidence matrices of the twelve blocks of D_4 and of D_8 that contain T, for q = 32](figures/figure2.png)
+
+**Figure 3.** The invariants that tell the two designs apart, for `q = 32, 128, 512` (Section 6.4). Programs:
+`examples/scripts/compare.py`, `examples/scripts/fig_delta.py`.
+
+![Figure 3: the differences Delta_k = n_k(D_sigma) - n_k(D_4) for q = 32, 128 and 512](figures/figure3.png)
+
+**Figure 4.** Dependencies among the formal proofs (Section 7.2). The boxes are grouped by theme: the new family, the
+comparison with `D_4` and uniqueness. An arrow points from a box to a box whose formal proofs use one of its Lean
+statements, as read off the proof terms (`verification/formal_dag.lean`); arrows implied by other arrows are omitted.
+Dashed boxes are the cited results and the computation that enter the formalisation as axioms, an asterisk marks a
+box with a result whose formal proof uses one of them, and thick frames mark the main theorems.
+
+![Figure 4: dependencies among the formal proofs of the numbered results of the paper](figures/figure4.png)
 
 ## Formal verification (`lean/`)
 
