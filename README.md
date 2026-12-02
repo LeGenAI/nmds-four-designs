@@ -2,7 +2,8 @@
 
 Companion repository of the paper
 
-> J.-H. Baek and J.-L. Kim, *A second infinite family of near-MDS codes holding 4-designs*.
+> J.-H. Baek and J.-L. Kim, *A second infinite family of near-MDS codes holding 4-designs*,
+> [arXiv:2611.39596](https://arxiv.org/abs/2611.39596) [cs.IT], 2026.
 
 For `q = 2^h` with `h >= 5` odd, the paper shows that the cyclic code of length `q+1` over `F_q` with zeros
 `beta^(±(s-1)), beta^(±s), beta^(±(s+1))`, `s = 2^((h-1)/2)`, is near-MDS and that its minimum-weight codewords hold
