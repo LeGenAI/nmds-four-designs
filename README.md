@@ -5,6 +5,14 @@ Companion repository of the paper
 > J.-H. Baek and J.-L. Kim, *A second infinite family of near-MDS codes holding 4-designs*,
 > [arXiv:2611.39596](https://arxiv.org/abs/2611.39596) [cs.IT], 2026.
 
+[![Paperlane Lean: builds](https://pragyaangaur.dev/Paperlane/lean/LeGenAI/nmds-four-designs.svg)](https://pragyaangaur.dev/Paperlane/lean/LeGenAI/nmds-four-designs.html)
+
+The badge records that `lake build` succeeds without `sorry` on a clean machine. What was proved, and under which
+assumptions, is in the Comparator report ([`verification/comparator-20261128-section5b/`](verification/comparator-20261128-section5b/),
+[`verification/CERTIFICATES.md`](verification/CERTIFICATES.md)): 59 statements checked against a challenge file
+that follows the paper, with the cited theorems and the computer certificate as named axioms (`Cited.*`,
+`Computed.*`).
+
 For `q = 2^h` with `h >= 5` odd, the paper shows that the cyclic code of length `q+1` over `F_q` with zeros
 `beta^(±(s-1)), beta^(±s), beta^(±(s+1))`, `s = 2^((h-1)/2)`, is near-MDS and that its minimum-weight codewords hold
 `4-(q+1, 6, (q-8)/2)` designs, not isomorphic to those of Tang and Ding (`s = 2`).
