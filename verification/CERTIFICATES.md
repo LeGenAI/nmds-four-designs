@@ -1,7 +1,8 @@
 # Comparator receipts
 
-Each run is `run_linux_comparator.sh <tag>`; its logs are in `linux-comparator-<tag>/`. A statement is
-certified when the Linux Comparator (Lean 4.29.0-rc6, Mathlib 1ea3462, default kernel replay) accepts the
+The table lists every Comparator run of the project, as history. Only the logs of the final run, `20261128-section5b`, are in
+this repository (`verification/comparator-20261128-section5b/`); the logs of the earlier runs are not included. A statement
+is certified when the Linux Comparator (Lean 4.29.0-rc6, Mathlib 1ea3462, default kernel replay) accepts the
 solution for it with the listed axioms.
 
 | run | suite | statements | result |
@@ -37,9 +38,9 @@ solution for it with the listed axioms.
 | **20261128-section5b** | Section 5 | prop_5_4, lem_5_8_2, thm_5_9, thm_1_3_1, thm_1_3_2 | **PASS** |
 
 Run `20261103-full` certified the 34 statements of the first version; run `20261104-final` certifies all 36
-statements of the submitted version, which adds Theorem 4.5; run `20261104-revision` certifies all 38 statements
-of the revision after the referee report, which adds Corollary 3.8; run `20261104-revision2` certifies all 40
-statements of the revision, which also adds Proposition 4.3 (disjointness). Definition nodes of the DAG count as
+statements of the next version, which adds Theorem 4.5; run `20261104-revision` certifies all 38 statements of
+a revised version, which adds Corollary 3.8; run `20261104-revision2` certifies all 40 statements of a second
+revised version, which also adds Proposition 4.3 (disjointness). Definition nodes of the DAG count as
 certified with it: they are the definitions the certified statements are written in.
 
 Run `20261127-arxiv` replayed the unchanged revision2 sources for the arXiv version. Run `20261127-arxiv2` certifies the

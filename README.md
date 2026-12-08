@@ -8,10 +8,10 @@ Companion repository of the paper
 [![Paperlane Lean: builds](https://pragyaangaur.dev/Paperlane/lean/LeGenAI/nmds-four-designs.svg)](https://pragyaangaur.dev/Paperlane/lean/LeGenAI/nmds-four-designs.html)
 
 The badge records that `lake build` succeeds without `sorry` on a clean machine. What was proved, and under which
-assumptions, is in the Comparator report ([`verification/comparator-20261128-section5b/`](verification/comparator-20261128-section5b/),
-[`verification/CERTIFICATES.md`](verification/CERTIFICATES.md)): 59 statements checked against a challenge file
-that follows the paper, with the cited theorems and the computer certificate as named axioms (`Cited.*`,
-`Computed.*`).
+assumptions, is in the verification report [`verification/`](verification/): the Lean Comparator checked 59
+statements against a challenge file that follows the paper, with the cited theorems and the computer certificate as
+named axioms (`Cited.*`, `Computed.*`). All Comparator runs of the project are listed in
+[`verification/CERTIFICATES.md`](verification/CERTIFICATES.md).
 
 For `q = 2^h` with `h >= 5` odd, the paper shows that the cyclic code of length `q+1` over `F_q` with zeros
 `beta^(±(s-1)), beta^(±s), beta^(±(s+1))`, `s = 2^((h-1)/2)`, is near-MDS and that its minimum-weight codewords hold
@@ -20,7 +20,7 @@ For `q = 2^h` with `h >= 5` odd, the paper shows that the cyclic code of length 
 | folder | content | paper |
 |---|---|---|
 | `lean/` | Lean 4 formalisation (59 statements), Comparator challenge, solution and suites | all numbered results |
-| `verification/` | Comparator receipts of run `20261128-section5b`, dependency DAG of the formal proofs | Section 7.2, Figure 4 |
+| `verification/` | verification report: Comparator receipts of run `20261128-section5b`, the axioms and the statements that use them, dependency DAG of the formal proofs | Section 7.2, Figure 4 |
 | `twists/` | certificate for `h <= 100` and the programs that produce and check it | Theorem 1.3, Section 5.3 |
 | `examples/` | programs and data for the tables, figures and examples | Equation (1), Section 6 |
 | `figures/` | Figures 1-4 of the paper, as shown below | |
@@ -69,11 +69,11 @@ of `PGL(2,q)` (which rest on the classification of finite simple groups), used b
 `CitedUnique.lean` Ding-Tang-Tonchev [DTT21, Thm 11], Gow-Quinlan [GQ09] and Bartoli-Zhou [BZ20, Thm 3.2, Rem 3.3],
 and in `Computed.lean` the certificate (checked by `twists/scripts/verify_certificate.py`), used by 5 statements of
 Section 5 and Theorem 1.3. Lemma 4.2, Theorem 1.2 and Corollary 4.4 are also certified with the overgroup property as
-a hypothesis. See `lean/README.md` and `verification/CERTIFICATES.md`.
+a hypothesis. See the verification report `verification/README.md`, and `lean/README.md`.
 
-Not formalised: the computations of Section 6 (tables, figures, invariants), Remark 5.10 and the remarks between
-numbered results. Proposition 3.9 identifies `D_4` (the dependent 6-sets of `C_4`) formally with the design of Tang
-and Ding.
+Not formalised (Section 7.2 of the paper): the example of Section 2.4, Remark 5.10, the computations of Section 6
+(tables, figures, invariants) and the remarks between numbered results. Proposition 3.9 identifies `D_4` (the
+dependent 6-sets of `C_4`) formally with the design of Tang and Ding.
 
 ## Certificate for `h <= 100` (`twists/`)
 

@@ -40,7 +40,8 @@ axiom. Section 5 uses three cited theorems, axioms in `CitedUnique.lean` (`Cited
 `PGL(2,q)`-invariant codes under the permutation action are the four trivial ones; `Cited.gowQuinlan`: a nonzero
 `c₀x + c₁x^θ + c₂x^(θ²)` has at most 4 roots; `Cited.bartoliZhou`: `{0, i, J}` with `J ≠ 2i` is not a Moore exponent
 set when `n > 4J + 2`), and the certificate of Section 5.3 as one axiom in `Computed.lean`
-(`Computed.trinomialCertificate`), which `papers/nmds_four_designs/twists/scripts/verify_certificate.py` checks.
+(`Computed.trinomialCertificate`), which the program `twists/scripts/verify_certificate.py` of this
+repository checks.
 
 | theorem | axioms |
 |---|---|
@@ -92,17 +93,17 @@ set when `n > 4J + 2`), and the certificate of Section 5.3 as one axiom in `Comp
 | `NMDSFourDesigns.lem_5_7_1` | standard axioms |
 | `NMDSFourDesigns.lem_5_7_2` | standard axioms |
 | `NMDSFourDesigns.lem_5_8_1` | standard axioms |
-| `NMDSFourDesigns.prop_4_1` | standard axioms and the cited axioms of `Cited.lean` |
-| `NMDSFourDesigns.prop_4_1_tau4_schur` | standard axioms and the cited axioms of `Cited.lean` |
-| `NMDSFourDesigns.prop_4_1_3_schur` | standard axioms and the cited axioms of `Cited.lean` |
-| `NMDSFourDesigns.lem_4_2` | standard axioms and the cited axioms of `Cited.lean` |
-| `NMDSFourDesigns.thm_1_2` | standard axioms and the cited axioms of `Cited.lean` |
-| `NMDSFourDesigns.cor_4_4` | standard axioms and the cited axioms of `Cited.lean` |
-| `NMDSFourDesigns.prop_5_4` | standard axioms and the axioms of `CitedUnique.lean`, `Computed.lean` (see the audit for which) |
-| `NMDSFourDesigns.lem_5_8_2` | standard axioms and the axioms of `CitedUnique.lean`, `Computed.lean` (see the audit for which) |
-| `NMDSFourDesigns.thm_5_9` | standard axioms and the axioms of `CitedUnique.lean`, `Computed.lean` (see the audit for which) |
-| `NMDSFourDesigns.thm_1_3_1` | standard axioms and the axioms of `CitedUnique.lean`, `Computed.lean` (see the audit for which) |
-| `NMDSFourDesigns.thm_1_3_2` | standard axioms and the axioms of `CitedUnique.lean`, `Computed.lean` (see the audit for which) |
+| `NMDSFourDesigns.prop_4_1` | standard axioms and `NMDSFourDesigns.Cited.bialternant` |
+| `NMDSFourDesigns.prop_4_1_tau4_schur` | standard axioms and `NMDSFourDesigns.Cited.bialternant` |
+| `NMDSFourDesigns.prop_4_1_3_schur` | standard axioms and `NMDSFourDesigns.Cited.bialternant` |
+| `NMDSFourDesigns.lem_4_2` | standard axioms and `NMDSFourDesigns.Cited.overgroupProperty` |
+| `NMDSFourDesigns.thm_1_2` | standard axioms and `NMDSFourDesigns.Cited.overgroupProperty` |
+| `NMDSFourDesigns.cor_4_4` | standard axioms and `NMDSFourDesigns.Cited.overgroupProperty` |
+| `NMDSFourDesigns.prop_5_4` | standard axioms and `NMDSFourDesigns.Cited.dtt21Theorem11` |
+| `NMDSFourDesigns.lem_5_8_2` | standard axioms and `NMDSFourDesigns.Cited.gowQuinlan` |
+| `NMDSFourDesigns.thm_5_9` | standard axioms and `NMDSFourDesigns.Cited.bartoliZhou`, `NMDSFourDesigns.Computed.trinomialCertificate` |
+| `NMDSFourDesigns.thm_1_3_1` | standard axioms and `NMDSFourDesigns.Cited.dtt21Theorem11` |
+| `NMDSFourDesigns.thm_1_3_2` | standard axioms and `NMDSFourDesigns.Cited.bartoliZhou`, `NMDSFourDesigns.Computed.trinomialCertificate` |
 
 ## Comparator
 
@@ -110,8 +111,9 @@ The statements were checked with the Comparator (`lake env comparator Comparator
 `...Cited.json` and `...Section5.json`), which replays the proofs in the Lean kernel and checks that the proved statements coincide with the
 challenge statements and use only the permitted axioms. Receipts of the runs:
 
-Each run is `run_linux_comparator.sh <tag>`; its logs are in `linux-comparator-<tag>/`. A statement is
-certified when the Linux Comparator (Lean 4.29.0-rc6, Mathlib 1ea3462, default kernel replay) accepts the
+The table lists every Comparator run of the project, as history. Only the logs of the final run, `20261128-section5b`, are in
+this repository (`verification/comparator-20261128-section5b/`); the logs of the earlier runs are not included. A statement
+is certified when the Linux Comparator (Lean 4.29.0-rc6, Mathlib 1ea3462, default kernel replay) accepts the
 solution for it with the listed axioms.
 
 | run | suite | statements | result |
@@ -147,9 +149,9 @@ solution for it with the listed axioms.
 | **20261128-section5b** | Section 5 | prop_5_4, lem_5_8_2, thm_5_9, thm_1_3_1, thm_1_3_2 | **PASS** |
 
 Run `20261103-full` certified the 34 statements of the first version; run `20261104-final` certifies all 36
-statements of the submitted version, which adds Theorem 4.5; run `20261104-revision` certifies all 38 statements
-of the revision after the referee report, which adds Corollary 3.8; run `20261104-revision2` certifies all 40
-statements of the revision, which also adds Proposition 4.3 (disjointness). Definition nodes of the DAG count as
+statements of the next version, which adds Theorem 4.5; run `20261104-revision` certifies all 38 statements of
+a revised version, which adds Corollary 3.8; run `20261104-revision2` certifies all 40 statements of a second
+revised version, which also adds Proposition 4.3 (disjointness). Definition nodes of the DAG count as
 certified with it: they are the definitions the certified statements are written in.
 
 Run `20261127-arxiv` replayed the unchanged revision2 sources for the arXiv version. Run `20261127-arxiv2` certifies the
