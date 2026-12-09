@@ -10,7 +10,8 @@ Companion repository of the paper
 The badge records that `lake build` succeeds without `sorry` on a clean machine. What was proved, and under which
 assumptions, is in the verification report [`verification/`](verification/): the Lean Comparator checked 59
 statements against a challenge file that follows the paper, with the cited theorems and the computer certificate as
-named axioms (`Cited.*`, `Computed.*`). All Comparator runs of the project are listed in
+named axioms (`Cited.*`, `Computed.*`). These six assumed inputs, with their sources, are listed in
+[`AXIOMS.md`](AXIOMS.md). All Comparator runs of the project are listed in
 [`verification/CERTIFICATES.md`](verification/CERTIFICATES.md).
 
 For `q = 2^h` with `h >= 5` odd, the paper shows that the cyclic code of length `q+1` over `F_q` with zeros
